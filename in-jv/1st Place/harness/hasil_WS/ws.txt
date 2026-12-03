@@ -1,0 +1,32 @@
+kontrol_wzs.txt:HYP_PAKET kontrol_wzs PQ=0.31 P_W=0.0 OA=[['o7jv', 0.2], ['wzs', 0.1]]: klip 372 · WER penuh 0.14647 · klip tanp
+pq25_wls2_zs.txt:HYP_PAKET pq25_wls2_zs PQ=0.25 P_W=0.1 OA=[['o7jv', 0.2], ['wl', 0.1]]: klip 372 · WER penuh 0.14304 · klip tan
+q_dasar.txt:HYP_PAKET q_dasar PQ=0.31 P_W=0.1 OA=[['o7jv', 0.2]]: klip 372 · WER penuh 0.14647 · klip tanpa keluaran anggota 0 �
+wls2_01.txt:HYP_PAKET wls2_01 PQ=0.31 P_W=0.0 OA=[['o7jv', 0.2], ['wl', 0.1]]: klip 372 · WER penuh 0.14601 · klip tanpa keluara
+wls2_zs.txt:HYP_PAKET wls2_zs PQ=0.31 P_W=0.1 OA=[['o7jv', 0.2], ['wl', 0.1]]: klip 372 · WER penuh 0.14710 · klip tanpa keluara
+=== IDENTITAS q_dasar vs eval 06qe ===
+q_dasar: klip beda dari acuan Q = 0 /372
+=== KONTROL urutan: kontrol_wzs vs q_dasar ===
+ACUAN q_dasar.jsonl: WER C2 14.37 · C5 14.72
+kontrol_wzs      | 14.37 +0.00 +0.00 +0.00 | 14.72 +0.00 +0.00 +0.00
+SILANG pemilih C2 → kontrol_wzs (WER 14.37) · gerbang di C2: GAGAL · di C5: GAGAL → GAGAL
+SILANG pemilih C5 → kontrol_wzs (WER 14.72) · gerbang di C5: GAGAL · di C2: GAGAL → GAGAL
+=== GERBANG SILANG 139 vs kontrol_wzs ===
+ACUAN kontrol_wzs.jsonl: WER C2 14.37 · C5 14.72
+varian           | C2: WER  ΔWER  Δsub  Δn+s | C5: WER  ΔWER  Δsub  Δn+s
+wls2_01          | 14.68 +0.31 -0.03 +0.22 | 14.58 -0.14 -0.19 -0.24
+pq25_wls2_zs     | 14.06 -0.31 -0.08 -0.17 | 14.37 -0.35 -0.27 -0.27
+wls2_zs          | 14.65 +0.28 +0.03 +0.25 | 14.72 +0.01 -0.04 -0.01
+SILANG pemilih C2 → pq25_wls2_zs (WER 14.06) · gerbang di C2: ok · di C5: ok → LULUS
+SILANG pemilih C5 → pq25_wls2_zs (WER 14.37) · gerbang di C5: ok · di C2: ok → LULUS
+VONIS-GERBANG-W1: LULUS
+=== 139 vs A2 (wj3_fa2), info ===
+ACUAN wj3_fa2.jsonl: WER C2 14.93 · C5 14.77
+varian           | C2: WER  ΔWER  Δsub  Δn+s | C5: WER  ΔWER  Δsub  Δn+s
+q_dasar          | 14.37 -0.56 -0.08 -0.37 | 14.72 -0.05 -0.07 -0.11
+wls2_01          | 14.68 -0.25 -0.11 -0.14 | 14.58 -0.19 -0.27 -0.35
+pq25_wls2_zs     | 14.06 -0.87 -0.17 -0.53 | 14.37 -0.40 -0.34 -0.38
+wls2_zs          | 14.65 -0.28 -0.06 -0.11 | 14.72 -0.04 -0.11 -0.13
+wj3      kata 17485 · non-id  8009: varian  3.11 · sub-lain  4.54 · hilang  2.17 | id salah  3.69 | sisipan  1.29  (poin WER penuh)
+q_dasar  kata 17485 · non-id  8009: varian  3.03 · sub-lain  4.46 · hilang  2.08 | id salah  3.71 | sisipan  1.37  (poin WER penuh)
+VONIS-WS selesai
+rc=0

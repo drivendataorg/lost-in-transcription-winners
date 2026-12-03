@@ -1,0 +1,34 @@
+SP-EN solution by Victor Callejas Fuentes
+Own source code and documentation: Mozilla Public License 2.0 (LICENSE).
+
+Third-party model weights, datasets, libraries and vendored files retain their
+respective licenses; MPL-2.0 does not relicense these assets. See
+docs/external_data_and_models.md and docs/third-party/.
+The original bundle includes onnx-asr 0.12.0 and its MIT license, preserved verbatim.
+
+Model attribution:
+- OpenAI: Whisper large-v3 model weights (Apache-2.0), Whisper large-v3-turbo
+  model weights (MIT); https://huggingface.co/openai/whisper-large-v3 and
+  https://huggingface.co/openai/whisper-large-v3-turbo.
+- Meta: omniASR-CTC-1B-v2 (Apache-2.0), fine-tuned for this solution;
+  https://github.com/facebookresearch/omnilingual-asr.
+- NVIDIA: Parakeet TDT 0.6B v3 (CC-BY-4.0), converted to ONNX by istupakov;
+  https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx.
+  The ONNX model is used zero-shot; no training change is made by this solution.
+- Qwen Team: Qwen3-ASR-1.7B (Apache-2.0), used zero-shot;
+  https://huggingface.co/Qwen/Qwen3-ASR-1.7B.
+- Silero Team: Silero VAD (MIT), distributed through faster-whisper;
+  https://github.com/snakers4/silero-vad.
+- istupakov and onnx-asr contributors: onnx-asr 0.12.0 (MIT); original notices
+  are preserved verbatim in the vendored bundle and docs/third-party/.
+
+Full Apache-2.0, CC-BY-4.0 and upstream MIT notices accompany this source release
+under docs/third-party/. License-source retrieval metadata is recorded there.
+Bangor Miami data are not redistributed; source and usage terms are documented
+in docs/external_data_and_models.md. Library environment distributions retain
+upstream licenses; the source release supplies dependency locks, not a copied
+Python environment.
+
+Documentation fonts: DejaVu Sans and DejaVu Sans Mono. The fonts are embedded
+in the PDF and rendered as vector outlines in the SVG figures; their Bitstream
+Vera / DejaVu license notices are included in docs/third-party/DejaVu-fonts.txt.

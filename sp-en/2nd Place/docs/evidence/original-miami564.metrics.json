@@ -1,0 +1,13 @@
+{
+  "clips": 564,
+  "wer": 0.17561537354253634,
+  "errors": 3660,
+  "reference_words": 20841,
+  "hashes": {
+    "references": "684862ae3a4f2720034b4cf225baf2e99b715a25148065ea85f7f73abd1dc4cc",
+    "predictions": "8188f199933abe309c429594dc14500fc3b4ba009e09596df8fbd8582289f9ef",
+    "official_score": "0009174e27522d644cedbc5fce597864e8a40cba2f021edf25a3b103d08895e3"
+  },
+  "dataset_role": "miami-selection",
+  "caveat": "Miami conversations excluded from weight training but used for model/fusion selection; not a blind test or private WER"
+}

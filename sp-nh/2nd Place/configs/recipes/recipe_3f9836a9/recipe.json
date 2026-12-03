@@ -1,0 +1,45 @@
+{
+  "ortho_recipe": "A",
+  "ortho_version": "2026-09-13.1",
+  "sample_rate": 16000,
+  "max_train_seconds": 60.0,
+  "split_seed": 20260913,
+  "val_per_variety": {
+    "azz": 5,
+    "nhw": 1,
+    "nhi": "all"
+  },
+  "dev_train_repeat": 3,
+  "dev_train_repeat_per_variety": {
+    "azz": 10,
+    "nhw": 10
+  },
+  "use_tetel_splits": [
+    "train",
+    "test"
+  ],
+  "drop_empty_text": true,
+  "heldout_speaker": {},
+  "augment_repeats": false,
+  "augment_speed_range": [
+    0.9,
+    1.1
+  ],
+  "augment_pitch_semitones": 2.0,
+  "augment_seed": 20260921,
+  "crossvar_max_rows": 0,
+  "extra_sources": {
+    "huasteca_asr": 18.0,
+    "openslr92_asr": 40.0,
+    "zacatlan_asr": 14.0,
+    "zongolica_asr": 8.0
+  },
+  "dev_all_train": true,
+  "recipe_id": "recipe_3f9836a9",
+  "versions": {
+    "librosa": "1.0.0",
+    "soundfile": "0.14.0",
+    "pandas": "3.0.6",
+    "numpy": "2.5.3"
+  }
+}

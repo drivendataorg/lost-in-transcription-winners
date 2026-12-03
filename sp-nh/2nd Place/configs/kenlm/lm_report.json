@@ -1,0 +1,22 @@
+{
+  "all": {
+    "sentences": 187514,
+    "words": 1663667,
+    "arpa_mb": 26.8
+  },
+  "azz": {
+    "sentences": 157893,
+    "words": 1393112,
+    "arpa_mb": 21.0
+  },
+  "nhi": {
+    "sentences": 11526,
+    "words": 103744,
+    "arpa_mb": 2.6
+  },
+  "nhw": {
+    "sentences": 9112,
+    "words": 88576,
+    "arpa_mb": 2.2
+  }
+}

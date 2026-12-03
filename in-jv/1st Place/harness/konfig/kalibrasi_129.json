@@ -1,0 +1,76 @@
+{
+ "catatan": "Pasangan kiriman BERSIH (seluruh beda paket tertangkap transkrip dev yang dirakit ulang dgn kode paket asli; RENCANA-V2 27 Sep 11:2x). K = jumlah konfigurasi yang dicoba di dev yang sama sebelum kandidat dipilih (taksiran dari jurnal; validasi juga dijalankan dgn K=1). Papan = halaman Submissions (publik).",
+ "pasangan": [
+  {
+   "nama": "v13→v14",
+   "a": "hyp_20260927/hyp_v13_V0.jsonl",
+   "b": "hyp_20260927/hyp_v14_V0.jsonl",
+   "papan_a": 0.2225,
+   "papan_b": 0.2235,
+   "jenis": "pilih",
+   "K": 3,
+   "sumber_K": "anggota 7B vs 3B × bobot Whisper 0,10/0,15/0,20 (LOSO); taksiran 3"
+  },
+  {
+   "nama": "v13→v15",
+   "a": "hyp_20260927/hyp_v13_V0.jsonl",
+   "b": "hyp_20260927/hyp_v15_V0.jsonl",
+   "papan_a": 0.2225,
+   "papan_b": 0.2154,
+   "jenis": "pengetahuan",
+   "K": 3,
+   "sumber_K": "inti B dipilih dari A/B/C di evaluator yang sama"
+  },
+  {
+   "nama": "v15→v16",
+   "a": "hyp_20260927/hyp_v15_V0.jsonl",
+   "b": "hyp_20260927/hyp_v16_V0.jsonl",
+   "papan_a": 0.2154,
+   "papan_b": 0.216,
+   "jenis": "pilih",
+   "K": 5,
+   "sumber_K": "kolam B∪C + kisi vB8/vBC5/vB16/vBC8 (jurnal 24 Sep 23:1x)"
+  },
+  {
+   "nama": "v15→v22",
+   "a": "hyp_20260927/hyp_v15_V0.jsonl",
+   "b": "hyp_20260927/hyp_v22.jsonl",
+   "papan_a": 0.2154,
+   "papan_b": 0.2096,
+   "jenis": "pengetahuan",
+   "K": 4,
+   "sumber_K": "v17 kolam3b + qtag V0/V1/V2"
+  },
+  {
+   "nama": "v7→v9",
+   "a": "hyp_20260927/hyp_v7p.jsonl",
+   "b": "hyp_20260927/hyp_v9p.jsonl",
+   "papan_a": 0.2489,
+   "papan_b": 0.2368,
+   "jenis": "pilih",
+   "K": 1,
+   "sumber_K": "bobot pemilih dipilih CV 4-fold × 3 benih + LOSO/LOCO"
+  },
+  {
+   "nama": "v9→v10",
+   "a": "hyp_20260927/hyp_v9p.jsonl",
+   "b": "hyp_20260927/hyp_v10p.jsonl",
+   "papan_a": 0.2368,
+   "papan_b": 0.2335,
+   "jenis": "pilih",
+   "K": 1,
+   "sumber_K": "konfigurasi pemilih kata dipilih CV 4-fold × 3 benih"
+  }
+ ],
+ "e_pecahan": [
+  {
+   "nama": "v22 bagian tag Jawa Qwen (v17→v22)",
+   "sumber_pasangan": "v15→v22",
+   "e": [
+    4.99,
+    6.56
+   ],
+   "catatan": "Informasi skor v22 dipecah (RENCANA-V2 27 Sep 12:xx): v15→v17 kolam sekeluarga (Δpenuh −0,143) + v17→v22 tag Jawa (Δpenuh −0,017, Δsub −0,086 SE 0,037, P 0,99). Papan bagian tag = −0,58 − kp_kolam×Δpenuh_kolam, kp_kolam ∈ {0 (pola kolam ≈0), 0,94}; e = (papan_tag − Δpenuh_tag)/Δsub_tag. Hanya MELEBARKAN sisi optimis jenis pengetahuan (mencegah membuang keunggulan); dikeluarkan saat pasangan sumber ditinggalkan di validasi (anti-bocor)."
+  }
+ ]
+}

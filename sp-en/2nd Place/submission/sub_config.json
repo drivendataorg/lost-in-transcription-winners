@@ -1,0 +1,164 @@
+{
+ "_comment": "sp-en CANDIDATE a_lite + omni_en (pending Victor): ROVER3 (v2b, s1, dev10; unchanged) + optional members turbo_ft (CT2 large-v3-turbo + LoRA turbo_all, es, no prompt), omni_en (omniASR CTC 1B v2 full FT 'oall', greedy + I rule, fp16-stored), Parakeet-TDT-0.6B-v3 zero-shot (onnx-asr CPU, parallel) and Qwen3-ASR-1.7B zero-shot (auto, bf16), CN-fused into the ROVER3 1-best with the FROZEN params artifacts/cn_fusion/prereg/a_lite_omni_frozen.json (pre-registered G2 PASS: hold-out LOGO -0.55 [-0.78,-0.24], short -1.79), then post rules. Time guard: optional members only if projected <= budget_s; else/if anything fails exactly ROVER3.",
+ "compute_type": "float16",
+ "batch_size": 8,
+ "time_budget_s": 6000,
+ "post": [
+  "I",
+  "iprotect",
+  "apos"
+ ],
+ "progress_parts": 4,
+ "systems": [
+  {
+   "name": "v2b_s0",
+   "model": "models/fw-large-v3-spen-v2b",
+   "weight": 1.0,
+   "options": {
+    "language": "es"
+   }
+  },
+  {
+   "name": "v2b_s1",
+   "model": "models/fw-large-v3-spen-s1",
+   "weight": 1.0,
+   "options": {
+    "language": "es"
+   }
+  },
+  {
+   "name": "v2b_dev10",
+   "model": "models/fw-large-v3-spen-dev10",
+   "weight": 1.0,
+   "options": {
+    "language": "es"
+   }
+  },
+  {
+   "name": "turbo_ft",
+   "model": "models/fw-large-v3-turbo-spen-ft",
+   "weight": 1.0,
+   "options": {
+    "language": "es"
+   },
+   "optional": true,
+   "cost": "turbo"
+  }
+ ],
+ "optional": {
+  "enabled": true,
+  "budget_s": 6000,
+  "safety": 1.3,
+  "cost": {
+   "whisper": [
+    5,
+    0.15,
+    0.035
+   ],
+   "turbo": [
+    5,
+    0.1,
+    0.02
+   ],
+   "qwen": [
+    30,
+    0.1,
+    0.04
+   ],
+   "parakeet": [
+    20,
+    0.25,
+    0.04
+   ],
+   "fusion": [
+    1,
+    0.01,
+    0.0005
+   ],
+   "omni": [
+    20,
+    0.05,
+    0.01
+   ]
+  },
+  "parakeet": {
+   "model": "models/parakeet-tdt-0.6b-v3-onnx",
+   "threads": 16
+  },
+  "qwen": {
+   "model": "models/qwen3-asr-1.7b",
+   "batch": 8,
+   "max_new_tokens": 2048
+  },
+  "fusion": {
+   "pivot": "rover3",
+   "members": [
+    [
+     "v2b",
+     "v2b_s0"
+    ],
+    [
+     "s1",
+     "v2b_s1"
+    ],
+    [
+     "dev10",
+     "v2b_dev10"
+    ],
+    [
+     "turbo_ft",
+     "turbo_ft"
+    ],
+    [
+     "parakeet_zs",
+     "parakeet"
+    ],
+    [
+     "qwen3asr_zs",
+     "qwen"
+    ],
+    [
+     "omni_en",
+     "omni"
+    ]
+   ],
+   "params": {
+    "T": {
+     "rover3": 1.0,
+     "v2b": 1.0,
+     "s1": 1.0,
+     "dev10": 1.0,
+     "turbo_ft": 1.0,
+     "parakeet_zs": 1.0,
+     "qwen3asr_zs": 1.0,
+     "omni_en": 1.0
+    },
+    "W": {
+     "v2b": 0.25,
+     "s1": 0.25,
+     "dev10": 0.0,
+     "turbo_ft": 2.0,
+     "parakeet_zs": 2.0,
+     "qwen3asr_zs": 1.5,
+     "omni_en": 1.0
+    },
+    "margin": 0.3
+   },
+   "params_source": "artifacts/cn_fusion/prereg/a_lite_omni_frozen.json sha256 faee6ba76f74c77fe81024b7161bfa50b37695cec6c376666a8055f032abbc05"
+  },
+  "omni": {
+   "model": "models/omni-ctc-1b-spen-oall",
+   "group": 48,
+   "chunk_s": 30.0,
+   "overlap_s": 2.0,
+   "max_batch_seconds": 90.0,
+   "amp": "fp16"
+  }
+ },
+ "_package": {
+  "name": "whisper_cn_alite_omni_v3",
+  "git": "6d6f476",
+  "built": "2026-09-30T23:16",
+  "status": "CANDIDATE (not approved): Miami −0.56; frozen-rule dev +0.24 to +0.42 (approximate); for an optional LB A/B vs ROVER3 at Victor's discretion"
+ }
+}

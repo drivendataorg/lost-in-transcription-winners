@@ -1,0 +1,8 @@
+# Build the pinned public runtime first, as documented in README.
+ARG BASE_IMAGE=spen-official-source:3087188
+FROM ${BASE_IMAGE}
+USER runtimeuser
+COPY check_cuda_libraries.py cudnn_reference_libraries.json /tmp/
+# The two locked cuDNN wheels share filenames; force a reference CUDA12 payload.
+RUN uv pip install --python /code_execution/.venv/bin/python --no-deps --reinstall nvidia-cudnn-cu12==9.24.0.43 \
+    && /code_execution/.venv/bin/python /tmp/check_cuda_libraries.py

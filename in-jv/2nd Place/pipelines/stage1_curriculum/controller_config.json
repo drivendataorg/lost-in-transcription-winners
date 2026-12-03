@@ -1,0 +1,29 @@
+{
+  "audio_stat_snapshot_sha256": "61562f09e18da302b77bfac61f959d7c2c202c1e2e948e922154f71c8f5d8836",
+  "claim": "/home/exouser/mozilla-data-collective-competition/work/wer_coordination/claims/stage1-curriculum/claim.json",
+  "controller_sources_sha256": {
+    "base_model_pins.json": "b1c94fbf3d440083f016072e55f10be147d9863291348ef2d02a955ec02ab959",
+    "model_integrity.py": "f7dd9c2341d79beeaab4ddf0e3394dc9b1229fa86e54080321bcb5b56dea009c",
+    "native_entry.py": "bda07b0940783a8b5cfe79fb5c6b1c2ac9246a0652415c6c3236f4c817af0b9c",
+    "train_controller.py": "e997ca9db3608ba951bad7d9bb3ca95bab58e206e172e7308852cdebabaf3a65"
+  },
+  "frozen_data": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/C1.host.frozen_data.json",
+  "frozen_data_sha256": "9894f12260598e02d0e0a3b691637011ff82efa0b846f6d6347f24cbd193aff5",
+  "gpu_uuid": "GPU-<uuid of the training GPU>",
+  "host_label": "mdc",
+  "hostname": "mdc",
+  "persistent_host": "exouser@${MDC_AUX_HOST}",
+  "python": "/home/exouser/venv-lit/bin/python",
+  "queue": [
+    {
+      "arm": "C1",
+      "seed": 23
+    }
+  ],
+  "queue_host_label": "mdc",
+  "root_disk_reserve_gib": 24,
+  "schema_version": 1,
+  "shm_root": "/dev/shm/stage1_curriculum",
+  "ssh_known_hosts": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/control/known_hosts",
+  "ssh_known_hosts_sha256": "bcf720d7c4959aba86de11f3dc14f915dabc2107df517d36209964c320de641e"
+}

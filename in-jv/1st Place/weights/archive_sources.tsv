@@ -1,0 +1,67 @@
+# Source of every file in submission.zip (jv, sha256 c44883a9...). CRC32 of each archive entry compared on 24 Oct 2026 with the source file
+# (run outputs: our object storage; upstream: original download; code: this repository). Run outputs are listed as "<job> <RUNID>: <path in the run output>".
+archive_path	size	crc32	source_type	source
+main.py	2075	94d724ae	code	submission/main.py (CRC32 equal)
+inference_impl.py	44383	0505a0c2	code	submission/inference_impl.py (CRC32 equal)
+lib_segmen.py	2261	26538d28	code	submission/lib_segmen.py (CRC32 equal)
+lib_selisih.py	7933	360fc482	code	submission/lib_selisih.py (CRC32 equal)
+lib_teks.py	4218	8559b41e	code	submission/lib_teks.py (CRC32 equal)
+LICENSE	16726	89884678	code	submission/LICENSE (CRC32 equal)
+omni_hf.py	13138	6bc28a80	code	submission/omni_hf.py (CRC32 equal)
+assets/model_omniasr7/model-00001.safetensors	3995171200	87acef42	run_output	omni7b_jv 20260927T1312a7: hf_omni7b_jv/model-00001.safetensors
+assets/model_omniasr7/model-00003.safetensors	3647718160	ed982b35	run_output	omni7b_jv 20260927T1312a7: hf_omni7b_jv/model-00003.safetensors
+assets/model_omniasr7/.complete	0	00000000	run_output	omni7b_jv 20260927T1312a7: hf_omni7b_jv/.complete
+assets/model_omniasr7/omni_config.json	836	b6767b0d	run_output	omni7b_jv 20260927T1312a7: hf_omni7b_jv/omni_config.json
+assets/model_omniasr7/model-00002.safetensors	3995162344	9a06f3a3	run_output	omni7b_jv 20260927T1312a7: hf_omni7b_jv/model-00002.safetensors
+assets/model_omniasr7/model-00000.safetensors	3972106040	d514a3ac	run_output	omni7b_jv 20260927T1312a7: hf_omni7b_jv/model-00000.safetensors
+assets/model_omniasr7/omniASR_tokenizer_written_v2.model	91481	ff7f66b3	upstream	omniASR tokenizer omniASR_tokenizer_written_v2.model (official omnilingual-asr asset; copied by training/jobs/port_omni)
+assets/model_omniasr7/fidelity.json	3067	72fefb57	run_output	omni7b_jv 20260927T1312a7: hf_omni7b_jv/fidelity.json
+assets/model_whisper/model.bin	3087284237	38258908	upstream	Systran/faster-whisper-large-v3 @ edaa852ec7e1: model.bin
+assets/model_whisper/.gitattributes	1519	83a10daa	upstream	Systran/faster-whisper-large-v3 @ edaa852ec7e1: .gitattributes
+assets/model_whisper/tokenizer.json	2480617	c359c4bd	upstream	Systran/faster-whisper-large-v3 @ edaa852ec7e1: tokenizer.json
+assets/model_whisper/README.md	2052	049f49d2	upstream	Systran/faster-whisper-large-v3 @ edaa852ec7e1: README.md
+assets/model_whisper/preprocessor_config.json	340	ded77d57	upstream	Systran/faster-whisper-large-v3 @ edaa852ec7e1: preprocessor_config.json
+assets/model_whisper/config.json	2394	e14495e8	upstream	Systran/faster-whisper-large-v3 @ edaa852ec7e1: config.json
+assets/model_whisper/vocabulary.json	1068114	893f48c9	upstream	Systran/faster-whisper-large-v3 @ edaa852ec7e1: vocabulary.json
+assets/model_qwen_pod/model.safetensors	4076191640	ed8a3099	run_output	t1_teks 20260914T0720t1: final_foldnodev/model.safetensors
+assets/model_qwen_pod/tokenizer_config.json	12487	1dcd864d	run_output	t1_teks 20260914T0720t1: final_foldnodev/tokenizer_config.json
+assets/model_qwen_pod/added_tokens.json	1566	c22c7f49	run_output	t1_teks 20260914T0720t1: final_foldnodev/added_tokens.json
+assets/model_qwen_pod/tokenizer.json	11429499	1c2cc547	run_output	t1_teks 20260914T0720t1: final_foldnodev/tokenizer.json
+assets/model_qwen_pod/generation_config.json	142	6e3dbdb9	run_output	t1_teks 20260914T0720t1: final_foldnodev/generation_config.json
+assets/model_qwen_pod/chat_template.json	1161	bfd9ba7b	run_output	t1_teks 20260914T0720t1: final_foldnodev/chat_template.json
+assets/model_qwen_pod/preprocessor_config.json	330	d1404a5b	run_output	t1_teks 20260914T0720t1: final_foldnodev/preprocessor_config.json
+assets/model_qwen_pod/merges.txt	1671853	42998796	run_output	t1_teks 20260914T0720t1: final_foldnodev/merges.txt
+assets/model_qwen_pod/config.json	6194	7759e314	run_output	t1_teks 20260914T0720t1: final_foldnodev/config.json
+assets/model_qwen_pod/special_tokens_map.json	1008	4822a9cb	run_output	t1_teks 20260914T0720t1: final_foldnodev/special_tokens_map.json
+assets/model_qwen_pod/vocab.json	2776833	8a9480f3	run_output	t1_teks 20260914T0720t1: final_foldnodev/vocab.json
+assets/model_qwen/model.safetensors	4076191640	c437dd33	run_output	s2_devakhir 20260909T0910s2: final/model.safetensors
+assets/model_qwen/tokenizer_config.json	12487	1dcd864d	run_output	s2_devakhir 20260909T0910s2: final/tokenizer_config.json
+assets/model_qwen/added_tokens.json	1566	c22c7f49	run_output	s2_devakhir 20260909T0910s2: final/added_tokens.json
+assets/model_qwen/tokenizer.json	11429499	1c2cc547	run_output	s2_devakhir 20260909T0910s2: final/tokenizer.json
+assets/model_qwen/generation_config.json	142	6e3dbdb9	run_output	s2_devakhir 20260909T0910s2: final/generation_config.json
+assets/model_qwen/chat_template.json	1161	bfd9ba7b	run_output	s2_devakhir 20260909T0910s2: final/chat_template.json
+assets/model_qwen/preprocessor_config.json	330	d1404a5b	run_output	s2_devakhir 20260909T0910s2: final/preprocessor_config.json
+assets/model_qwen/merges.txt	1671853	42998796	run_output	s2_devakhir 20260909T0910s2: final/merges.txt
+assets/model_qwen/config.json	6194	7759e314	run_output	s2_devakhir 20260909T0910s2: final/config.json
+assets/model_qwen/special_tokens_map.json	1008	4822a9cb	run_output	s2_devakhir 20260909T0910s2: final/special_tokens_map.json
+assets/model_qwen/vocab.json	2776833	8a9480f3	run_output	s2_devakhir 20260909T0910s2: final/vocab.json
+assets/model/tokenizer_config.json	7344	01f4a87b	run_output	fp8_kemas 20260929T08Qfp: model_fp8/tokenizer_config.json
+assets/model/model-00002-of-00002.safetensors	13588338176	169867bd	run_output	fp8_kemas 20260929T08Qfp: model_fp8/model-00002-of-00002.safetensors
+assets/model/tokenizer.json	11424262	5a8ef784	run_output	fp8_kemas 20260929T08Qfp: model_fp8/tokenizer.json
+assets/model/generation_config.json	183	eed9b99e	run_output	fp8_kemas 20260929T08Qfp: model_fp8/generation_config.json
+assets/model/model-00001-of-00002.safetensors	20002957520	2f93bde8	run_output	fp8_kemas 20260929T08Qfp: model_fp8/model-00001-of-00002.safetensors
+assets/model/chat_template.json	6772	8cea88d2	run_output	fp8_kemas 20260929T08Qfp: model_fp8/chat_template.json
+assets/model/model.safetensors.index.json	3869199	474339f9	run_output	fp8_kemas 20260929T08Qfp: model_fp8/model.safetensors.index.json
+assets/model/processor_config.json	2356	1dee3f01	run_output	fp8_kemas 20260929T08Qfp: model_fp8/processor_config.json
+assets/model/recipe.yaml	321	88c9696d	run_output	fp8_kemas 20260929T08Qfp: model_fp8/recipe.yaml
+assets/model/preprocessor_config.json	603	36c0ac4d	run_output	fp8_kemas 20260929T08Qfp: model_fp8/preprocessor_config.json
+assets/model/chat_template.jinja	6519	3cbf6c9c	run_output	fp8_kemas 20260929T08Qfp: model_fp8/chat_template.jinja
+assets/model/merges.txt	1671839	327cfba1	run_output	fp8_kemas 20260929T08Qfp: model_fp8/merges.txt
+assets/model/config.json	24961	5b01ef53	run_output	fp8_kemas 20260929T08Qfp: model_fp8/config.json
+assets/model/vocab.json	2776833	8a9480f3	run_output	fp8_kemas 20260929T08Qfp: model_fp8/vocab.json
+assets/flash_attn-2.8.3+cu130torch2.11-cp312-cp312-linux_x86_64.whl	242365039	5b8ee1a2	upstream	prebuilt flash-attention 2.8.3 wheel (mjun0812/flash-attention-prebuild-wheels v0.9.4)
+assets/model_whisper2/config.json	2394	e14495e8	run_output	whisperlora_s2_jv 20261002T04s2: ct2_t2full/config.json
+assets/model_whisper2/model.bin	3087284237	21bfba03	run_output	whisperlora_s2_jv 20261002T04s2: ct2_t2full/model.bin
+assets/model_whisper2/preprocessor_config.json	357	2f5344b9	run_output	whisperlora_s2_jv 20261002T04s2: ct2_t2full/preprocessor_config.json
+assets/model_whisper2/tokenizer.json	3930645	44a7f8bd	run_output	whisperlora_s2_jv 20261002T04s2: ct2_t2full/tokenizer.json
+assets/model_whisper2/vocabulary.json	1068114	893f48c9	run_output	whisperlora_s2_jv 20261002T04s2: ct2_t2full/vocabulary.json

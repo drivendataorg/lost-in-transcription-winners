@@ -1,0 +1,43 @@
+{
+ "status": "complete",
+ "finished_hst": "2026-09-30T00:41:45",
+ "official_panel372": {
+  "p372_r1_2449": {
+   "pooled": 1751,
+   "conversation_2": 429,
+   "conversation_5": 1322
+  },
+  "p372_r1_E3": {
+   "pooled": 1026,
+   "conversation_2": 303,
+   "conversation_5": 723
+  },
+  "p372_r2_E3": {
+   "pooled": 1023,
+   "conversation_2": 303,
+   "conversation_5": 720
+  },
+  "p372_r2_2449": {
+   "pooled": 1751,
+   "conversation_2": 429,
+   "conversation_5": 1322
+  }
+ },
+ "paired_delta_E3_minus_2449": {
+  "r1": -725,
+  "r2": -728
+ },
+ "paired_check_le_plus30": true,
+ "replay_rc": {
+  "p372_r1_2449": 0,
+  "p372_r1_E3": 0,
+  "p372_r2_E3": 0,
+  "p372_r2_2449": 0,
+  "runtime2118_E3": 0
+ },
+ "all_replays_complete": true,
+ "runtime2118_wall_seconds": 1393,
+ "runtime2118_rtf_h100": 0.030171106779293914,
+ "runtime_check_lt_3600": true,
+ "technical_pass": true
+}

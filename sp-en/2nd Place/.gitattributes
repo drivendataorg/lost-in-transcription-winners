@@ -1,0 +1,11 @@
+# Preserve evidence and training fingerprints byte for byte across Windows/WSL.
+* -text
+*.sh text eol=lf
+*.pdf binary
+*.png binary
+*.zip binary
+# Markdown hard line breaks and the verbatim upstream license retain trailing spaces.
+*.md whitespace=-blank-at-eol
+LICENSE whitespace=-blank-at-eol
+docs/third-party/DejaVu-fonts.txt whitespace=-blank-at-eol
+*.ttf binary

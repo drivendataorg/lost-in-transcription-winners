@@ -1,0 +1,162 @@
+{
+ "config": {
+  "base_model": "/kaggle/temp/omniasr_ctc_1b_v2_hf",
+  "target_lang": null,
+  "preproc": "layernorm",
+  "train_manifests": [
+   {
+    "path": "data/processed/manifests/miami_train.csv",
+    "weight": 1
+   },
+   {
+    "path": "data/processed/manifests/comp_dev_spen.csv",
+    "weight": 5
+   }
+  ],
+  "source_weights": {},
+  "val_manifest": "data/processed/manifests/holdout.csv",
+  "val_filter": null,
+  "cv": {
+   "source": "comp_dev",
+   "n_folds": 2,
+   "group_col": "convo_id",
+   "strat_col": "language",
+   "fold": null,
+   "folds_csv": "data/interim/folds_comp_dev_spen.csv",
+   "seed": 0
+  },
+  "output_dir": "/kaggle/working/oall_run",
+  "labels": {
+   "min_char_count": 3,
+   "extra_chars": "",
+   "text_col": "text",
+   "include_val_text": false,
+   "from_vocab": null
+  },
+  "min_dur": 0.5,
+  "max_dur": 30.0,
+  "max_chars_per_sec": 30.0,
+  "optimizer": "adamw8bit",
+  "lr": 5e-05,
+  "lr_head": 0.001,
+  "weight_decay": 0.0,
+  "betas": [
+   0.9,
+   0.98
+  ],
+  "adam_eps": 1e-08,
+  "schedule": "linear_cosine",
+  "warmup_steps": 200,
+  "min_lr_ratio": 0.05,
+  "hold_ratio": 0.4,
+  "init_lr_scale": 0.01,
+  "final_lr_scale": 0.05,
+  "max_steps": 1600,
+  "freeze_encoder_steps": 0,
+  "max_batch_seconds": 100,
+  "max_batch_items": 32,
+  "grad_accum": 2,
+  "max_grad_norm": 1.0,
+  "bf16": false,
+  "fp16": true,
+  "gradient_checkpointing": true,
+  "freeze_feature_encoder": true,
+  "model_overrides": {
+   "mask_time_prob": 0.05,
+   "mask_time_length": 10,
+   "mask_feature_prob": 0.01,
+   "mask_feature_length": 64,
+   "layerdrop": 0.05,
+   "activation_dropout": 0.1,
+   "hidden_dropout": 0.0,
+   "attention_dropout": 0.0,
+   "feat_proj_dropout": 0.0,
+   "final_dropout": 0.0
+  },
+  "augment": {
+   "speed_prob": 0.5,
+   "speeds": [
+    0.9,
+    1.0,
+    1.1
+   ],
+   "gain_prob": 0.3,
+   "noise_prob": 0.15,
+   "snr_db": [
+    5,
+    30
+   ],
+   "lowpass_prob": 0.4,
+   "lowpass_hz": [
+    2000,
+    7500
+   ],
+   "highpass_prob": 0.2,
+   "phone_prob": 0.1,
+   "reverb_prob": 0.1
+  },
+  "seed": 42,
+  "num_workers": 2,
+  "mp_context": null,
+  "device": "auto",
+  "cuda_mem_fraction": null,
+  "lora": null,
+  "inter_ctc": null,
+  "sr_ctc": null,
+  "log_every": 25,
+  "eval_every": 500,
+  "save_every": 250,
+  "save_total_limit": 0,
+  "early_stopping_patience": 0,
+  "early_stopping_min_delta": 0.0,
+  "eval_max_batch_seconds": 60,
+  "eval_chunk_s": 30.0,
+  "eval_overlap_s": 2.0,
+  "eval_ref_col": "text_raw",
+  "cache_val_audio": false,
+  "description": "sp-en omni_en: omniASR CTC 1B v2 full FT (Kaggle T4, fp16 + 8-bit AdamW, grad ckpt). Miami minus the 4 hold-out conversations (unfiltered) x1 + dev x5. Runs: oall (val = Miami hold-out; --set val_manifest=...), oA (--fold 0), oB (--fold 1) with --folds-csv folds_comp_dev_spen.csv --set cv.n_folds=2. Targets = official normaliser + case + I rule (ops/kaggle/build_omni_en_dataset.py).",
+  "save_best": false
+ },
+ "labels_n": 65,
+ "seed": 42,
+ "optimizer": "bnb.optim.AdamW8bit",
+ "amp": "fp16",
+ "device": "cuda",
+ "train_rows": 7248,
+ "val_rows": 564,
+ "train_by_source": {
+  "miami": {
+   "n": 7098,
+   "hours": 20.046
+  },
+  "comp_dev": {
+   "n": 150,
+   "hours": 0.545
+  }
+ },
+ "row_filter_stats": {
+  "dropped": {
+   "too_many_chars_per_sec": 26,
+   "too_long": 5
+  },
+  "unknown_chars": {
+   "3": 2,
+   "Á": 2,
+   "6": 2,
+   "4": 1,
+   "´": 1,
+   "7": 1
+  }
+ },
+ "manifests": {
+  "data/processed/manifests/miami_train.csv": "dfc30069c59bc4e570933c28b6bda1c823757a78e6ee8bd21badedc1f882f465",
+  "data/processed/manifests/comp_dev_spen.csv": "2fda86dfa48b6e17ad69b232b4aa9f9a78254527608fb5356f3163d57dfae1ec",
+  "data/processed/manifests/holdout.csv": "7668bccc57bed1981a861b9ed48eeb172a59c5bc418ae59f0c75520bcc5b5d50"
+ },
+ "leak_guard_removed": 0,
+ "step": 1600,
+ "epoch": 3,
+ "best_val_wer": 0.3321337747708843,
+ "best_step": 1500,
+ "elapsed_s": 11735.7
+}

@@ -1,0 +1,32 @@
+{
+ "stage": "stage1b",
+ "seed": 23,
+ "host": "mdc2",
+ "assembled_from_checkpoint": "checkpoint-238",
+ "reason": "final save hit ENOSPC on /dev/shm after 238/238 updates; checkpoint model shards are written by the same trainer.save_model routine at the same step",
+ "tensors": 1259,
+ "dtype": [
+  "torch.float32"
+ ],
+ "finite": true,
+ "files": [
+  "added_tokens.json",
+  "config.json",
+  "generation_config.json",
+  "merges.txt",
+  "model-00001-of-00002.safetensors",
+  "model-00002-of-00002.safetensors",
+  "model.safetensors.index.json",
+  "normalizer.json",
+  "preprocessor_config.json",
+  "special_tokens_map.json",
+  "tokenizer.json",
+  "tokenizer_config.json",
+  "vocab.json"
+ ],
+ "shards_sha256": {
+  "model-00001-of-00002.safetensors": "b3c9fa4266fe839ed8d4df000706350b50ae26154cb19053c611481d1989a079",
+  "model-00002-of-00002.safetensors": "eee0cebbe0d430fe29f9da32a082bdb404a34905b5864e2bda26cc8c15c4063d"
+ },
+ "final": "/dev/shm/E/23/stage1b/final"
+}

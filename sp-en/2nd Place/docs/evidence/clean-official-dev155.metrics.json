@@ -1,0 +1,13 @@
+{
+  "clips": 155,
+  "wer": 0.07068482178614337,
+  "errors": 353,
+  "reference_words": 4994,
+  "hashes": {
+    "references": "b023d630fa4cec4d907d84d15705c6aa69f846786852918a995259f6bfc45201",
+    "predictions": "f43c878d14193413bdbe09fe91c56933db20ad70926c3602bfc8615febb09af8",
+    "official_score": "0009174e27522d644cedbc5fce597864e8a40cba2f021edf25a3b103d08895e3"
+  },
+  "dataset_role": "dev-seen",
+  "caveat": "complete dev includes training data for final models; diagnostic only, not private WER"
+}

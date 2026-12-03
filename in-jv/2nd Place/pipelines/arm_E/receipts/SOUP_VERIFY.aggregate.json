@@ -1,0 +1,12 @@
+{
+ "tensors": 1259,
+ "finite": true,
+ "dtypes": [
+  "torch.float16"
+ ],
+ "keys_equal_member": true,
+ "proj_out_tied_or_absent": true,
+ "files": [
+  "model.safetensors"
+ ]
+}

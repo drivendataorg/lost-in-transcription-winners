@@ -1,0 +1,96 @@
+{
+ "run": "e_arm",
+ "inputs": {
+  "cand": {
+   "panel372": [
+    1026,
+    1026
+   ],
+   "conversation_2": [
+    303,
+    303
+   ],
+   "conversation_5": [
+    723,
+    723
+   ],
+   "other512": [
+    812,
+    812
+   ]
+  },
+  "ctrl": {
+   "panel372": [
+    null,
+    null
+   ],
+   "conversation_2": [
+    null,
+    null
+   ],
+   "conversation_5": [
+    null,
+    null
+   ],
+   "other512": [
+    null,
+    null
+   ]
+  },
+  "c2s2": {
+   "panel372": [
+    1002,
+    1001
+   ],
+   "conversation_2": [
+    295,
+    295
+   ],
+   "conversation_5": [
+    707,
+    706
+   ],
+   "other512": [
+    816,
+    817
+   ]
+  }
+ },
+ "betawi": {
+  "cand": 5264,
+  "c2s2": 5236
+ },
+ "max_abs_clip_delta_vs_c2s2": {
+  "panel372_r1": 6,
+  "panel372_r2": 6,
+  "other512_r1": 3,
+  "other512_r2": 3
+ },
+ "top3_excluded_delta_vs_c2s2": {
+  "panel372_r1": {
+   "total_delta": 24,
+   "delta_without_top3": 10
+  },
+  "panel372_r2": {
+   "total_delta": 25,
+   "delta_without_top3": 11
+  },
+  "other512_r1": {
+   "total_delta": -4,
+   "delta_without_top3": -6
+  },
+  "other512_r2": {
+   "total_delta": -5,
+   "delta_without_top3": -6
+  }
+ },
+ "checks": {
+  "B1_panel372_worst_le_1032": true,
+  "B2_other512_worst_le_857": true,
+  "B3_conversations_le_c2s2_worst_plus_20": true,
+  "B4_no_clip_abs_delta_ge_30": true,
+  "B4_worst_clip_abs_delta": 6,
+  "B5_betawi_le_c2s2_plus_30": true
+ },
+ "SHIP": true
+}

@@ -1,0 +1,7 @@
+# Suroboyoan (Surabaya Javanese) prompted speech — Jaal047 (training subset used by UHM, Lost In Transcription IN-JV)
+
+**What it is.** "Dataset Audio Perkataan Vulgar Bahasa Jawa Dialek Surabaya" (Hugging Face `Jaal047/profanity-speech-suroboyoan`, revision `e2f7c810`; https://huggingface.co/datasets/Jaal047/profanity-speech-suroboyoan): short recordings in the Surabaya (Suroboyoan, East Java) variety of Javanese with transcripts, built for profanity-detection research.
+**Licence.** CC BY-SA 4.0 (dataset card). Attribution: Rijal Akhdan Khairulah (dataset author, as named on the card). This package is a re-publication of the subset we used, under the same licence (share-alike).
+**Contents.** 300 clips (0.72 h) as 16 kHz mono FLAC under `audio/train/` (250 clips) and `audio/test/` (50 clips), the source's two splits, both of which we trained on; `manifest.tsv` gives file, duration, transcript as distributed and split. Clips longer than 30 s were excluded from training by the trainer; they are included here unchanged. Targets passed through the competition's own text normaliser at training time; the text in manifest.tsv is as distributed by the source.
+**Context.** Lost In Transcription: Indonesian-Javanese Track (Mozilla Data Collective / DrivenData, Sept–Oct 2026); prize-finalist submission id-3284 (University of Hawaii at Manoa). Published at the close of the competition to satisfy the rule that external training data be made available on the Mozilla Data Collective.
+**Contact.** Samuel Watson, University of Hawaii at Manoa

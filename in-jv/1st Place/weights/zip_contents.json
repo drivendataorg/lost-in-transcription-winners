@@ -1,0 +1,328 @@
+{
+ "archive": "submission_v2.zip",
+ "archive_size": 57519988091,
+ "archive_sha256": "c44883a97b3c3c25b277f9f4f5d8546d0a141c8da86fada2e61fd7491871ed89",
+ "source": "central directory of the archive (sizes and CRC32 as stored)",
+ "files": [
+  {
+   "name": "main.py",
+   "size": 2075,
+   "crc32": "94d724ae"
+  },
+  {
+   "name": "inference_impl.py",
+   "size": 44383,
+   "crc32": "0505a0c2"
+  },
+  {
+   "name": "lib_segmen.py",
+   "size": 2261,
+   "crc32": "26538d28"
+  },
+  {
+   "name": "lib_selisih.py",
+   "size": 7933,
+   "crc32": "360fc482"
+  },
+  {
+   "name": "lib_teks.py",
+   "size": 4218,
+   "crc32": "8559b41e"
+  },
+  {
+   "name": "LICENSE",
+   "size": 16726,
+   "crc32": "89884678"
+  },
+  {
+   "name": "omni_hf.py",
+   "size": 13138,
+   "crc32": "6bc28a80"
+  },
+  {
+   "name": "assets/model_omniasr7/model-00001.safetensors",
+   "size": 3995171200,
+   "crc32": "87acef42"
+  },
+  {
+   "name": "assets/model_omniasr7/model-00003.safetensors",
+   "size": 3647718160,
+   "crc32": "ed982b35"
+  },
+  {
+   "name": "assets/model_omniasr7/.complete",
+   "size": 0,
+   "crc32": "00000000"
+  },
+  {
+   "name": "assets/model_omniasr7/omni_config.json",
+   "size": 836,
+   "crc32": "b6767b0d"
+  },
+  {
+   "name": "assets/model_omniasr7/model-00002.safetensors",
+   "size": 3995162344,
+   "crc32": "9a06f3a3"
+  },
+  {
+   "name": "assets/model_omniasr7/model-00000.safetensors",
+   "size": 3972106040,
+   "crc32": "d514a3ac"
+  },
+  {
+   "name": "assets/model_omniasr7/omniASR_tokenizer_written_v2.model",
+   "size": 91481,
+   "crc32": "ff7f66b3"
+  },
+  {
+   "name": "assets/model_omniasr7/fidelity.json",
+   "size": 3067,
+   "crc32": "72fefb57"
+  },
+  {
+   "name": "assets/model_whisper/model.bin",
+   "size": 3087284237,
+   "crc32": "38258908"
+  },
+  {
+   "name": "assets/model_whisper/.gitattributes",
+   "size": 1519,
+   "crc32": "83a10daa"
+  },
+  {
+   "name": "assets/model_whisper/tokenizer.json",
+   "size": 2480617,
+   "crc32": "c359c4bd"
+  },
+  {
+   "name": "assets/model_whisper/README.md",
+   "size": 2052,
+   "crc32": "049f49d2"
+  },
+  {
+   "name": "assets/model_whisper/preprocessor_config.json",
+   "size": 340,
+   "crc32": "ded77d57"
+  },
+  {
+   "name": "assets/model_whisper/config.json",
+   "size": 2394,
+   "crc32": "e14495e8"
+  },
+  {
+   "name": "assets/model_whisper/vocabulary.json",
+   "size": 1068114,
+   "crc32": "893f48c9"
+  },
+  {
+   "name": "assets/model_qwen_pod/model.safetensors",
+   "size": 4076191640,
+   "crc32": "ed8a3099"
+  },
+  {
+   "name": "assets/model_qwen_pod/tokenizer_config.json",
+   "size": 12487,
+   "crc32": "1dcd864d"
+  },
+  {
+   "name": "assets/model_qwen_pod/added_tokens.json",
+   "size": 1566,
+   "crc32": "c22c7f49"
+  },
+  {
+   "name": "assets/model_qwen_pod/tokenizer.json",
+   "size": 11429499,
+   "crc32": "1c2cc547"
+  },
+  {
+   "name": "assets/model_qwen_pod/generation_config.json",
+   "size": 142,
+   "crc32": "6e3dbdb9"
+  },
+  {
+   "name": "assets/model_qwen_pod/chat_template.json",
+   "size": 1161,
+   "crc32": "bfd9ba7b"
+  },
+  {
+   "name": "assets/model_qwen_pod/preprocessor_config.json",
+   "size": 330,
+   "crc32": "d1404a5b"
+  },
+  {
+   "name": "assets/model_qwen_pod/merges.txt",
+   "size": 1671853,
+   "crc32": "42998796"
+  },
+  {
+   "name": "assets/model_qwen_pod/config.json",
+   "size": 6194,
+   "crc32": "7759e314"
+  },
+  {
+   "name": "assets/model_qwen_pod/special_tokens_map.json",
+   "size": 1008,
+   "crc32": "4822a9cb"
+  },
+  {
+   "name": "assets/model_qwen_pod/vocab.json",
+   "size": 2776833,
+   "crc32": "8a9480f3"
+  },
+  {
+   "name": "assets/model_qwen/model.safetensors",
+   "size": 4076191640,
+   "crc32": "c437dd33"
+  },
+  {
+   "name": "assets/model_qwen/tokenizer_config.json",
+   "size": 12487,
+   "crc32": "1dcd864d"
+  },
+  {
+   "name": "assets/model_qwen/added_tokens.json",
+   "size": 1566,
+   "crc32": "c22c7f49"
+  },
+  {
+   "name": "assets/model_qwen/tokenizer.json",
+   "size": 11429499,
+   "crc32": "1c2cc547"
+  },
+  {
+   "name": "assets/model_qwen/generation_config.json",
+   "size": 142,
+   "crc32": "6e3dbdb9"
+  },
+  {
+   "name": "assets/model_qwen/chat_template.json",
+   "size": 1161,
+   "crc32": "bfd9ba7b"
+  },
+  {
+   "name": "assets/model_qwen/preprocessor_config.json",
+   "size": 330,
+   "crc32": "d1404a5b"
+  },
+  {
+   "name": "assets/model_qwen/merges.txt",
+   "size": 1671853,
+   "crc32": "42998796"
+  },
+  {
+   "name": "assets/model_qwen/config.json",
+   "size": 6194,
+   "crc32": "7759e314"
+  },
+  {
+   "name": "assets/model_qwen/special_tokens_map.json",
+   "size": 1008,
+   "crc32": "4822a9cb"
+  },
+  {
+   "name": "assets/model_qwen/vocab.json",
+   "size": 2776833,
+   "crc32": "8a9480f3"
+  },
+  {
+   "name": "assets/model/tokenizer_config.json",
+   "size": 7344,
+   "crc32": "01f4a87b"
+  },
+  {
+   "name": "assets/model/model-00002-of-00002.safetensors",
+   "size": 13588338176,
+   "crc32": "169867bd"
+  },
+  {
+   "name": "assets/model/tokenizer.json",
+   "size": 11424262,
+   "crc32": "5a8ef784"
+  },
+  {
+   "name": "assets/model/generation_config.json",
+   "size": 183,
+   "crc32": "eed9b99e"
+  },
+  {
+   "name": "assets/model/model-00001-of-00002.safetensors",
+   "size": 20002957520,
+   "crc32": "2f93bde8"
+  },
+  {
+   "name": "assets/model/chat_template.json",
+   "size": 6772,
+   "crc32": "8cea88d2"
+  },
+  {
+   "name": "assets/model/model.safetensors.index.json",
+   "size": 3869199,
+   "crc32": "474339f9"
+  },
+  {
+   "name": "assets/model/processor_config.json",
+   "size": 2356,
+   "crc32": "1dee3f01"
+  },
+  {
+   "name": "assets/model/recipe.yaml",
+   "size": 321,
+   "crc32": "88c9696d"
+  },
+  {
+   "name": "assets/model/preprocessor_config.json",
+   "size": 603,
+   "crc32": "36c0ac4d"
+  },
+  {
+   "name": "assets/model/chat_template.jinja",
+   "size": 6519,
+   "crc32": "3cbf6c9c"
+  },
+  {
+   "name": "assets/model/merges.txt",
+   "size": 1671839,
+   "crc32": "327cfba1"
+  },
+  {
+   "name": "assets/model/config.json",
+   "size": 24961,
+   "crc32": "5b01ef53"
+  },
+  {
+   "name": "assets/model/vocab.json",
+   "size": 2776833,
+   "crc32": "8a9480f3"
+  },
+  {
+   "name": "assets/flash_attn-2.8.3+cu130torch2.11-cp312-cp312-linux_x86_64.whl",
+   "size": 242365039,
+   "crc32": "5b8ee1a2"
+  },
+  {
+   "name": "assets/model_whisper2/config.json",
+   "size": 2394,
+   "crc32": "e14495e8"
+  },
+  {
+   "name": "assets/model_whisper2/model.bin",
+   "size": 3087284237,
+   "crc32": "21bfba03"
+  },
+  {
+   "name": "assets/model_whisper2/preprocessor_config.json",
+   "size": 357,
+   "crc32": "2f5344b9"
+  },
+  {
+   "name": "assets/model_whisper2/tokenizer.json",
+   "size": 3930645,
+   "crc32": "44a7f8bd"
+  },
+  {
+   "name": "assets/model_whisper2/vocabulary.json",
+   "size": 1068114,
+   "crc32": "893f48c9"
+  }
+ ]
+}

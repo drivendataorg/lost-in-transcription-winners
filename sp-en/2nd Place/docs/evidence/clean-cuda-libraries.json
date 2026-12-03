@@ -1,0 +1,18 @@
+{
+  "distribution": "nvidia-cudnn-cu12",
+  "version": "9.24.0.43",
+  "all_wheel_library_hashes_match": true,
+  "reference_payload_identical": true,
+  "libraries": {
+    "libcudnn.so.9": "0f43113ec6b171f93236560541f3b95104fed2516b19000a0e7047a5cc12f8ee",
+    "libcudnn_adv.so.9": "6007f67989b1ac8d5bbd7129fa6200ba4ae4b5c0558a4dfe4d50c19ee59569cb",
+    "libcudnn_cnn.so.9": "2b78023b42c8c82018f01dc9f94fe29ec9ba350580dd53b1750501dcb2a34ecf",
+    "libcudnn_engines_precompiled.so.9": "c70e63247cdc14311b8b2efad0eb79674dd7297c27f9f23466ae4214cd415145",
+    "libcudnn_engines_runtime_compiled.so.9": "35ec33cfd4f42c6240d18d141d52af4cf9cafdae2bc9ba292390bbbfded7a172",
+    "libcudnn_engines_tensor_ir.so.9": "cca873cbd32645e7011a5272d9032827ebdb632166a063a1a1a96ea6831fbeb0",
+    "libcudnn_ext.so.9": "920c0fe6b74fe6a8eed85faa446230e1a555b8afc02e03638a0dfa264b4ae7be",
+    "libcudnn_graph.so.9": "dac0584e8f279e910bff4241e28b56efd399898038a5c94a0b6338bc9bc41d13",
+    "libcudnn_heuristic.so.9": "b4e69e7b97da5bd825f169f6d108fe71dc0352e99e9a0ffc7200401830c297cf",
+    "libcudnn_ops.so.9": "8b51427d9807335c5873e74a40425989a20dd74af0332c90449cf19853cf8013"
+  }
+}

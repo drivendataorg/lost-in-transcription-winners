@@ -1,0 +1,71 @@
+{
+ "fleurs_jv_id": {
+  "name": "FLEURS Javanese + Indonesian read speech (training subset used by UHM, Lost In Transcription IN-JV)",
+  "locale": "jv-ID",
+  "licenseAbbreviation": "CC-BY-4.0",
+  "rows": 5366,
+  "hours": 19.3,
+  "note": "Javanese and Indonesian; locale set to jv-ID, the Indonesian half is described in the datasheet",
+  "tar": "fleurs_jv_id.tar.gz",
+  "tar_bytes": 634167,
+  "tar_sha256": "1438e979ab157893c90f20b8d990c0621271c9b6932680fc32e9065df2ceb4f9"
+ },
+ "librivox_indonesia": {
+  "name": "LibriVox-Indonesia read audiobooks, seven languages of Indonesia (training subset used by UHM, Lost In Transcription IN-JV)",
+  "locale": "id-ID",
+  "licenseAbbreviation": "CC0-1.0",
+  "rows": 7061,
+  "hours": 8.61,
+  "tar": "librivox_indonesia.tar.gz",
+  "tar_bytes": 497249,
+  "tar_sha256": "4c4db4991a4680d68f33621689a92b3d0476c50e7daaf05191eb45fd4a16db86"
+ },
+ "openslr41_javanese": {
+  "name": "OpenSLR 41 — Large Javanese TTS speech corpus (training subset used by UHM, Lost In Transcription IN-JV)",
+  "locale": "jv-ID",
+  "licenseAbbreviation": "CC-BY-SA-4.0",
+  "rows": 5822,
+  "hours": 6.99,
+  "tar": "openslr41_javanese.tar.gz",
+  "tar_bytes": 474719,
+  "tar_sha256": "8a7f2e95759577ea5c094421326b53c9ad08f88c634574e98af6cf8714e4b41e"
+ },
+ "suroboyoan_jaal047": {
+  "name": "Suroboyoan (Surabaya Javanese) prompted speech — Jaal047 (training subset used by UHM, Lost In Transcription IN-JV)",
+  "locale": "jv-ID",
+  "licenseAbbreviation": "CC-BY-SA-4.0",
+  "rows": 300,
+  "hours": 0.72,
+  "tar": "suroboyoan_jaal047.tar.gz",
+  "tar_bytes": 20290,
+  "tar_sha256": "13e9a98158b2c2028b8b8ed91989da0ecfe877c83c240c173ebd4f78e0bac845"
+ },
+ "youtube_ccby_harvest_tier80c": {
+  "name": "CC-BY YouTube Javanese/Indonesian speech segments with our pseudo-labels, agreement-filtered (tier80c; used by UHM, Lost In Transcription IN-JV)",
+  "locale": "jv-ID",
+  "license": "CC BY 3.0 (YouTube Creative Commons Attribution license); our pseudo-labels released under CC BY",
+  "license_note": "CC BY 3.0 is given as a custom licence string because the MDC licence list has no CC-BY-3.0 entry",
+  "rows": 981,
+  "hours": 6.6,
+  "hours_kept_le_30s": 6.57,
+  "tar": "youtube_ccby_harvest_tier80c.tar.gz",
+  "tar_bytes": 131657,
+  "tar_sha256": "100c9d2e6b6c38e4a0ff83cfeae1b4da0c87cee4519172c5040f652cb0b000f3"
+ },
+ "errington_jje1_javanese": {
+  "name": "Errington \"Javanese conversations 1\" (PARADISEC JJE1) — repaired alignments used by UHM, Lost In Transcription IN-JV (metadata listing)",
+  "locale": "jv-ID",
+  "license": "Custom: by permission of the rights holder (Prof. J. Joseph Errington, Yale; permission to use the recordings for training and evaluating speech-recognition models given 2026-09-15; the terms of publication on MDC are being arranged with him); access via the depositor / PARADISEC JJE1",
+  "rows": 1594,
+  "hours": 5.64,
+  "restrictions": "This entry holds metadata only (no audio, no transcript text). An upload to MDC of the audio segments and transcripts used in training, behind a request-access gate, is being arranged with the rights holder.",
+  "tar": "errington_jje1_javanese.tar.gz",
+  "tar_bytes": 86293,
+  "tar_sha256": "efc90fedebeaf187f104fbd8658366ed57fa4ebf2d564035e2f73a6e2f39230c",
+  "revised": "2026-11-10",
+  "submitted_2026_11_09": {
+   "tar_bytes": 86329,
+   "tar_sha256": "fd29532ed6d80e8f125fe844bc4ad5ab52b69e0e6a7a5fa0755adad9f7926b9f"
+  }
+ }
+}

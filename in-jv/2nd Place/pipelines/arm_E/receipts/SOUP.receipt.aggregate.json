@@ -1,0 +1,10 @@
+{
+ "soup": "/dev/shm/E/soup",
+ "model_sha256": "bc71a5570aeeff6bae7c1748ea4e047d697b2c17712c7be518995ed824fcfb0c",
+ "members": {
+  "23": "/dev/shm/E/23/stage2/final",
+  "96": "/dev/shm/E/gather/96/final",
+  "1337": "/dev/shm/E/gather/1337/final"
+ },
+ "completed": "2026-09-29T23:15:54 HST"
+}

@@ -1,0 +1,62 @@
+{
+  "all_match": true,
+  "manifests": {
+    "miami_train.csv": {
+      "generated_rows": 7124,
+      "reference_rows": 7124,
+      "all_fields_and_order_match": true,
+      "field_differences": {
+        "path": 0,
+        "convo_id": 0,
+        "source": 0,
+        "language": 0,
+        "speaker": 0,
+        "duration": 0,
+        "split": 0,
+        "text": 0,
+        "utt_id": 0,
+        "text_raw": 0
+      },
+      "generated_sha256": "ac301f839c09f77cca783eb13081b6d4709ee3e3ce37886b6d8db7756655de1c",
+      "reference_sha256": "ac301f839c09f77cca783eb13081b6d4709ee3e3ce37886b6d8db7756655de1c"
+    },
+    "holdout.csv": {
+      "generated_rows": 564,
+      "reference_rows": 564,
+      "all_fields_and_order_match": true,
+      "field_differences": {
+        "path": 0,
+        "convo_id": 0,
+        "source": 0,
+        "language": 0,
+        "speaker": 0,
+        "duration": 0,
+        "split": 0,
+        "text": 0,
+        "utt_id": 0,
+        "text_raw": 0
+      },
+      "generated_sha256": "1ed15e0239f050002859e56036e27ee5d87e710c6bd8fae5395eb6a897f4c55f",
+      "reference_sha256": "1ed15e0239f050002859e56036e27ee5d87e710c6bd8fae5395eb6a897f4c55f"
+    },
+    "comp_dev_spen.csv": {
+      "generated_rows": 155,
+      "reference_rows": 155,
+      "all_fields_and_order_match": true,
+      "field_differences": {
+        "path": 0,
+        "convo_id": 0,
+        "source": 0,
+        "language": 0,
+        "speaker": 0,
+        "duration": 0,
+        "split": 0,
+        "text": 0,
+        "utt_id": 0,
+        "text_raw": 0
+      },
+      "generated_sha256": "9505c7a06bc3932c03f430e784aacbc0a0a7b967a9abfdd12d20c5950959e913",
+      "reference_sha256": "9505c7a06bc3932c03f430e784aacbc0a0a7b967a9abfdd12d20c5950959e913"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+ "lipat": {
+  "2": {
+   "omni": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/omni_lipat2.jsonl",
+   "qwen": [
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/s2l2_Indonesian_fa2.jsonl",
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/s2l2_Javanese_fa2.jsonl",
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/pod_Indonesian_fa2.jsonl",
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/pod_Javanese_fa2.jsonl"
+   ],
+   "held": "$LIT_DATA/lomba-transkripsi/v2/data/dev_lipat_hanya2.jsonl"
+  },
+  "5": {
+   "omni": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/omni_lipat5.jsonl",
+   "qwen": [
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/s2l5_Indonesian_fa2.jsonl",
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/s2l5_Javanese_fa2.jsonl",
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/pod_Indonesian_fa2.jsonl",
+    "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/qtag/pod_Javanese_fa2.jsonl"
+   ],
+   "held": "$LIT_DATA/lomba-transkripsi/v2/data/dev_lipat_hanya5.jsonl"
+  }
+ },
+ "whisper": {
+  "tahap": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/k1_0545_tahap_whisper.json",
+  "csv": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/k1_0545_submission.csv"
+ },
+ "oa": {
+  "o7jv": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/a7/o7jv_jav_Latn_u.jsonl",
+  "o7b": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/a7/o7b_jav_Latn_u.jsonl",
+  "wl": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/a7/wl_u.jsonl",
+  "wzs": "$LIT_DATA/lomba-transkripsi/v2/analisis/wasit/a7/wzs_u.jsonl"
+ },
+ "varian": {
+  "q_dasar": {
+   "P_W": 0.1,
+   "OA": [
+    [
+     "o7jv",
+     0.2
+    ]
+   ],
+   "P_Q": 0.31
+  },
+  "kontrol_wzs": {
+   "P_W": 0.0,
+   "OA": [
+    [
+     "o7jv",
+     0.2
+    ],
+    [
+     "wzs",
+     0.1
+    ]
+   ],
+   "P_Q": 0.31
+  },
+  "wls2_01": {
+   "P_W": 0.0,
+   "OA": [
+    [
+     "o7jv",
+     0.2
+    ],
+    [
+     "wl",
+     0.1
+    ]
+   ],
+   "P_Q": 0.31
+  },
+  "pq25_wls2_zs": {
+   "P_W": 0.1,
+   "OA": [
+    [
+     "o7jv",
+     0.2
+    ],
+    [
+     "wl",
+     0.1
+    ]
+   ],
+   "P_Q": 0.25
+  },
+  "wls2_zs": {
+   "P_W": 0.1,
+   "OA": [
+    [
+     "o7jv",
+     0.2
+    ],
+    [
+     "wl",
+     0.1
+    ]
+   ],
+   "P_Q": 0.31
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "dataset": "ASR Javanese-Lumajang Dialect (MDC), spontaneous Javanese with Indonesian code-switching, WhatsApp-collected, human post-edited transcripts",
+ "dataset_id": "mdc.cmumq51mj0aacny078eindv36.asr-javanese-lumajang-dialect",
+ "licence": "CC-BY-NC-SA-4.0 (via MDC; no redistribution; access only through MDC; commercial use needs admin approval)",
+ "permission_status": "MDC Request Access dataset: access approved and terms accepted; downloaded through the MDC API on 2026-09-30 05:15 UTC",
+ "source_archive": {
+  "path": "/home/exouser/opendata/lumajang_asr/asr-javanese-lumajang-dialect.tar.gz",
+  "sha256": "0dfc2faa402957aada1172580624e4bee8cdc23f6409978a85d4dd472f4a4d88",
+  "bytes": 85337493
+ },
+ "manifest_path": "/home/exouser/opendata/lumajang_asr/manifest_norm.tsv",
+ "manifest_sha256": "95285c4deae30e4be13242fa1038a031bd3795ed1a372feacfba8d2d7806c2fb",
+ "manifest_format": "tsv",
+ "manifest_columns": [
+  "clip",
+  "text"
+ ],
+ "full_manifest_path": "/home/exouser/opendata/lumajang_asr/manifest_full.tsv",
+ "full_manifest_columns": [
+  "clip",
+  "text",
+  "duration",
+  "speaker",
+  "split",
+  "source",
+  "whole_clip",
+  "pcm_sha256"
+ ],
+ "hours": 9.8906,
+ "rows": 1849,
+ "rows_whole_clip": 735,
+ "rows_cut_from_long_clips": 1114,
+ "speakers": 5,
+ "source_inventory": {
+  "opus_files": 1320,
+  "source_hours": 10.21,
+  "source_duration_p10_p50_p90_max_s": [
+   19.4,
+   29.5,
+   33.1,
+   44.2
+  ],
+  "rows_over_30s": 586,
+  "hours_over_30s": 5.23,
+  "tsv_columns": [
+   "audio_filename",
+   "speaker_number",
+   "proposed transcription",
+   "post-edited transcription"
+  ],
+  "post_edited_nonempty": 1320,
+  "post_edited_rows_differing_from_proposed": 1320,
+  "words_per_s_p10_p50_p90": [
+   1.23,
+   1.64,
+   2.06
+  ],
+  "post_edited_rows_with_non_ascii": 34
+ },
+ "processing": "librosa.load(sr=16000, mono) -> int16 (trainer-identical decode); whole clips <= 30 s kept; clips > 30 s cut at pauses with CPU MMS_FA forced alignment (work/data_prep/tools/fa_cut.py, Betawi-extra recipe: null-alignment p95 clip-score threshold, DP cut into <= 30 s at largest inter-word gaps, 0.5 s margins); filters 1-30 s, 0.3-4.5 words/s, <= 800 chars, <= 440 tokens; targets = post-edited transcription, whitespace-collapsed, aggressive diacritic fold (training/text_norm.fold_diacritics(aggressive=True), as scripts/prepare_mdc.py applied to TTS Lumajang); 16 kHz mono 16-bit FLAC",
+ "prep_aggregate": {
+  "rows": 1320,
+  "long_rows": 585,
+  "aligned_hours": 5.215,
+  "null_clip_lp_p50_p90_p95_p99": [
+   -1.965,
+   -1.073,
+   -0.874,
+   -0.477
+  ],
+  "true_clip_lp_p5_p50_p95": [
+   -0.85,
+   -0.306,
+   -0.079
+  ],
+  "threshold_null_p95": -0.874,
+  "true_clips": 1170,
+  "true_clips_above_threshold": 1119,
+  "dropped": {
+   "below_null_threshold": 51,
+   "rate_outside_0.3_4.5_wps": 5
+  },
+  "kept_clips": 1849,
+  "kept_hours": 9.8906,
+  "kept_whole": 735,
+  "kept_cut": 1114,
+  "speakers": 5,
+  "flac_bytes": 631082205,
+  "dur_q_10_50_90": [
+   8.3,
+   20.0,
+   28.6
+  ],
+  "words_per_s_p50": 1.67,
+  "non_ascii_rows_after_fold": 9,
+  "decoders": {
+   "librosa": 1314,
+   "ffmpeg": 6
+  },
+  "elapsed_s": 1593
+ },
+ "integrity_gate_L0": {
+  "result": "PASS",
+  "vs_injv_dev": {
+   "raw_sha_matches": 0,
+   "pcm_sha_matches": 0,
+   "fingerprint_matches(<0.15)": 0,
+   "near(0.15-0.25)": 0,
+   "duration_candidate_pairs": 16367,
+   "best_rate_min": 0.308,
+   "best_rate_p50": 0.415
+  },
+  "vs_jember": {
+   "raw_sha_matches": 0,
+   "pcm_sha_matches": 0,
+   "fingerprint_matches(<0.15)": 0,
+   "near(0.15-0.25)": 0,
+   "duration_candidate_pairs": 2879,
+   "best_rate_min": 0.286,
+   "best_rate_p50": 0.447
+  },
+  "transcript_hash_matches_vs_dev": 0,
+  "new_internal_pcm_duplicates": 0,
+  "method": "16 kHz decode; raw-file sha256, decoded-PCM sha256, and a 0.5 s x 6-band binarised log-energy fingerprint compared at +-1 frame for all pairs within +-0.3 s duration; match = Hamming rate < 0.15; transcript = sha256 of scorer-normalised, diacritic-folded text vs the 372 dev references",
+  "path": "/home/exouser/opendata/lumajang_asr/L0_GATE.aggregate.json"
+ },
+ "audio_copies": "1,849 FLAC clips on the main machine and on two training machines; SHA256SUMS verified 2026-09-30 06:14 UTC",
+ "audio_format": "FLAC 16 kHz mono PCM_16",
+ "audio_sha256sums": "/home/exouser/opendata/lumajang_asr/SHA256SUMS",
+ "text_postfix": "typographic quotes/dashes/ellipsis mapped to ASCII after the fold; 0 non-ASCII characters remain in the manifest text",
+ "target_kind": "transcription",
+ "transcript_column": "text",
+ "audio_languages": [
+  "jv",
+  "id"
+ ],
+ "transcript_languages": [
+  "jv",
+  "id"
+ ],
+ "track": "IN-JV",
+ "needs_pseudo_labels": false,
+ "register": "spontaneous informal Javanese-matrix speech, ages 17-25, Lumajang (East Java), WhatsApp channel, code-switching into Indonesian (not quantified)",
+ "intended_use": "breadth insert (stage 1b) of submission id-3228; when this record was written the plan was a x1 continuation on the submission-3006 weights",
+ "attribution": "ASR Javanese-Lumajang Dialect, steward Yustri Agung Prastiyono, funder Bahasa Bahana, via the Mozilla Data Collective (CC-BY-NC-SA-4.0).",
+ "written_utc": "2026-09-30T06:12:28Z",
+ "written_by": "participant pipeline, lumajang_asr prep 2026-09-29 HST"
+}

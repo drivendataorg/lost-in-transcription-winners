@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Trained weights: downloaded by scripts/download_weights.py (only the config is tracked)
+submission/assets/*
+!submission/assets/ensemble.json
+submission/.cache/
+
+# Data, outputs and build artifacts
+/data/
+outputs/
+tmp/
+*.zip

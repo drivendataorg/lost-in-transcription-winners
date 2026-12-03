@@ -1,0 +1,2199 @@
+encoder_frontend.feature_extractor.layers.0.conv.weight	(512, 1, 10)	torch.float32
+encoder_frontend.feature_extractor.layers.0.conv.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.0.layer_norm.weight	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.0.layer_norm.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.1.conv.weight	(512, 512, 3)	torch.float32
+encoder_frontend.feature_extractor.layers.1.conv.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.1.layer_norm.weight	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.1.layer_norm.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.2.conv.weight	(512, 512, 3)	torch.float32
+encoder_frontend.feature_extractor.layers.2.conv.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.2.layer_norm.weight	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.2.layer_norm.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.3.conv.weight	(512, 512, 3)	torch.float32
+encoder_frontend.feature_extractor.layers.3.conv.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.3.layer_norm.weight	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.3.layer_norm.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.4.conv.weight	(512, 512, 3)	torch.float32
+encoder_frontend.feature_extractor.layers.4.conv.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.4.layer_norm.weight	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.4.layer_norm.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.5.conv.weight	(512, 512, 2)	torch.float32
+encoder_frontend.feature_extractor.layers.5.conv.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.5.layer_norm.weight	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.5.layer_norm.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.6.conv.weight	(512, 512, 2)	torch.float32
+encoder_frontend.feature_extractor.layers.6.conv.bias	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.6.layer_norm.weight	(512,)	torch.float32
+encoder_frontend.feature_extractor.layers.6.layer_norm.bias	(512,)	torch.float32
+encoder_frontend.post_extract_layer_norm.weight	(512,)	torch.float32
+encoder_frontend.post_extract_layer_norm.bias	(512,)	torch.float32
+encoder_frontend.model_dim_proj.weight	(2048, 512)	torch.float32
+encoder_frontend.model_dim_proj.bias	(2048,)	torch.float32
+encoder_frontend.pos_encoder.conv.bias	(2048,)	torch.float32
+encoder_frontend.pos_encoder.conv.weight_g	(1, 1, 128)	torch.float32
+encoder_frontend.pos_encoder.conv.weight_v	(2048, 128, 128)	torch.float32
+encoder.layers.0.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.0.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.0.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.0.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.0.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.0.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.0.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.0.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.0.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.0.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.0.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.0.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.0.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.0.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.0.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.0.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.1.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.1.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.1.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.1.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.1.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.1.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.1.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.1.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.1.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.1.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.1.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.1.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.1.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.1.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.1.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.1.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.2.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.2.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.2.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.2.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.2.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.2.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.2.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.2.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.2.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.2.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.2.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.2.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.2.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.2.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.2.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.2.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.3.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.3.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.3.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.3.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.3.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.3.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.3.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.3.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.3.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.3.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.3.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.3.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.3.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.3.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.3.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.3.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.4.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.4.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.4.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.4.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.4.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.4.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.4.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.4.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.4.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.4.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.4.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.4.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.4.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.4.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.4.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.4.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.5.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.5.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.5.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.5.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.5.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.5.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.5.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.5.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.5.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.5.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.5.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.5.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.5.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.5.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.5.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.5.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.6.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.6.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.6.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.6.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.6.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.6.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.6.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.6.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.6.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.6.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.6.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.6.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.6.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.6.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.6.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.6.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.7.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.7.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.7.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.7.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.7.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.7.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.7.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.7.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.7.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.7.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.7.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.7.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.7.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.7.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.7.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.7.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.8.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.8.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.8.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.8.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.8.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.8.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.8.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.8.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.8.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.8.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.8.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.8.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.8.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.8.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.8.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.8.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.9.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.9.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.9.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.9.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.9.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.9.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.9.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.9.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.9.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.9.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.9.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.9.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.9.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.9.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.9.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.9.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.10.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.10.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.10.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.10.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.10.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.10.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.10.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.10.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.10.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.10.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.10.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.10.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.10.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.10.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.10.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.10.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.11.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.11.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.11.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.11.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.11.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.11.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.11.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.11.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.11.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.11.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.11.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.11.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.11.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.11.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.11.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.11.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.12.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.12.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.12.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.12.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.12.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.12.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.12.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.12.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.12.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.12.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.12.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.12.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.12.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.12.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.12.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.12.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.13.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.13.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.13.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.13.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.13.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.13.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.13.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.13.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.13.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.13.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.13.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.13.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.13.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.13.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.13.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.13.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.14.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.14.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.14.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.14.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.14.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.14.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.14.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.14.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.14.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.14.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.14.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.14.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.14.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.14.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.14.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.14.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.15.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.15.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.15.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.15.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.15.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.15.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.15.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.15.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.15.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.15.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.15.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.15.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.15.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.15.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.15.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.15.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.16.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.16.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.16.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.16.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.16.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.16.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.16.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.16.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.16.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.16.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.16.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.16.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.16.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.16.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.16.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.16.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.17.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.17.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.17.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.17.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.17.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.17.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.17.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.17.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.17.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.17.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.17.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.17.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.17.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.17.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.17.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.17.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.18.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.18.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.18.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.18.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.18.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.18.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.18.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.18.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.18.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.18.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.18.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.18.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.18.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.18.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.18.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.18.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.19.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.19.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.19.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.19.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.19.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.19.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.19.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.19.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.19.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.19.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.19.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.19.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.19.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.19.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.19.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.19.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.20.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.20.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.20.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.20.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.20.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.20.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.20.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.20.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.20.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.20.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.20.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.20.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.20.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.20.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.20.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.20.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.21.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.21.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.21.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.21.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.21.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.21.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.21.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.21.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.21.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.21.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.21.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.21.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.21.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.21.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.21.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.21.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.22.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.22.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.22.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.22.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.22.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.22.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.22.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.22.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.22.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.22.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.22.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.22.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.22.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.22.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.22.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.22.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.23.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.23.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.23.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.23.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.23.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.23.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.23.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.23.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.23.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.23.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.23.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.23.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.23.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.23.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.23.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.23.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.24.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.24.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.24.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.24.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.24.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.24.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.24.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.24.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.24.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.24.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.24.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.24.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.24.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.24.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.24.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.24.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.25.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.25.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.25.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.25.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.25.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.25.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.25.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.25.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.25.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.25.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.25.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.25.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.25.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.25.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.25.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.25.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.26.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.26.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.26.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.26.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.26.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.26.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.26.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.26.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.26.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.26.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.26.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.26.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.26.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.26.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.26.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.26.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.27.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.27.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.27.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.27.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.27.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.27.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.27.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.27.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.27.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.27.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.27.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.27.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.27.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.27.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.27.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.27.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.28.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.28.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.28.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.28.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.28.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.28.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.28.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.28.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.28.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.28.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.28.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.28.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.28.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.28.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.28.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.28.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.29.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.29.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.29.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.29.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.29.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.29.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.29.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.29.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.29.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.29.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.29.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.29.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.29.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.29.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.29.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.29.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.30.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.30.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.30.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.30.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.30.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.30.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.30.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.30.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.30.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.30.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.30.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.30.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.30.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.30.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.30.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.30.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.31.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.31.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.31.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.31.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.31.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.31.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.31.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.31.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.31.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.31.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.31.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.31.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.31.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.31.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.31.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.31.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.32.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.32.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.32.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.32.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.32.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.32.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.32.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.32.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.32.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.32.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.32.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.32.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.32.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.32.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.32.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.32.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.33.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.33.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.33.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.33.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.33.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.33.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.33.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.33.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.33.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.33.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.33.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.33.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.33.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.33.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.33.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.33.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.34.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.34.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.34.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.34.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.34.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.34.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.34.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.34.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.34.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.34.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.34.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.34.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.34.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.34.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.34.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.34.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.35.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.35.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.35.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.35.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.35.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.35.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.35.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.35.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.35.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.35.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.35.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.35.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.35.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.35.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.35.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.35.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.36.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.36.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.36.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.36.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.36.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.36.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.36.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.36.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.36.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.36.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.36.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.36.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.36.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.36.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.36.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.36.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.37.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.37.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.37.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.37.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.37.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.37.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.37.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.37.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.37.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.37.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.37.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.37.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.37.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.37.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.37.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.37.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.38.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.38.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.38.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.38.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.38.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.38.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.38.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.38.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.38.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.38.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.38.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.38.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.38.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.38.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.38.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.38.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.39.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.39.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.39.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.39.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.39.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.39.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.39.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.39.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.39.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.39.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.39.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.39.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.39.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.39.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.39.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.39.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.40.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.40.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.40.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.40.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.40.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.40.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.40.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.40.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.40.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.40.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.40.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.40.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.40.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.40.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.40.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.40.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.41.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.41.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.41.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.41.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.41.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.41.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.41.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.41.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.41.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.41.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.41.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.41.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.41.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.41.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.41.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.41.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.42.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.42.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.42.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.42.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.42.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.42.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.42.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.42.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.42.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.42.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.42.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.42.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.42.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.42.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.42.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.42.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.43.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.43.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.43.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.43.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.43.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.43.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.43.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.43.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.43.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.43.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.43.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.43.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.43.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.43.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.43.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.43.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.44.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.44.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.44.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.44.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.44.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.44.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.44.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.44.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.44.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.44.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.44.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.44.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.44.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.44.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.44.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.44.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.45.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.45.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.45.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.45.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.45.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.45.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.45.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.45.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.45.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.45.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.45.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.45.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.45.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.45.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.45.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.45.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.46.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.46.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.46.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.46.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.46.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.46.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.46.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.46.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.46.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.46.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.46.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.46.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.46.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.46.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.46.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.46.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.47.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.47.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.47.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.47.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.47.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.47.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.47.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.47.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.47.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.47.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.47.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.47.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.47.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.47.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.47.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.47.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.48.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.48.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.48.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.48.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.48.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.48.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.48.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.48.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.48.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.48.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.48.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.48.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.48.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.48.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.48.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.48.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.49.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.49.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.49.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.49.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.49.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.49.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.49.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.49.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.49.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.49.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.49.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.49.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.49.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.49.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.49.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.49.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.50.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.50.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.50.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.50.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.50.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.50.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.50.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.50.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.50.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.50.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.50.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.50.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.50.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.50.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.50.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.50.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.51.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.51.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.51.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.51.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.51.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.51.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.51.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.51.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.51.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.51.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.51.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.51.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.51.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.51.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.51.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.51.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.52.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.52.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.52.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.52.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.52.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.52.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.52.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.52.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.52.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.52.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.52.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.52.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.52.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.52.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.52.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.52.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.53.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.53.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.53.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.53.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.53.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.53.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.53.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.53.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.53.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.53.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.53.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.53.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.53.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.53.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.53.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.53.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.54.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.54.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.54.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.54.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.54.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.54.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.54.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.54.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.54.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.54.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.54.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.54.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.54.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.54.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.54.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.54.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.55.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.55.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.55.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.55.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.55.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.55.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.55.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.55.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.55.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.55.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.55.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.55.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.55.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.55.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.55.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.55.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.56.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.56.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.56.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.56.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.56.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.56.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.56.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.56.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.56.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.56.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.56.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.56.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.56.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.56.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.56.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.56.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.57.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.57.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.57.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.57.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.57.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.57.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.57.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.57.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.57.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.57.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.57.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.57.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.57.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.57.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.57.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.57.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.58.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.58.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.58.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.58.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.58.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.58.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.58.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.58.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.58.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.58.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.58.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.58.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.58.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.58.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.58.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.58.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.59.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.59.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.59.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.59.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.59.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.59.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.59.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.59.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.59.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.59.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.59.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.59.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.59.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.59.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.59.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.59.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.60.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.60.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.60.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.60.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.60.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.60.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.60.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.60.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.60.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.60.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.60.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.60.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.60.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.60.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.60.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.60.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.61.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.61.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.61.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.61.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.61.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.61.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.61.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.61.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.61.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.61.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.61.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.61.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.61.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.61.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.61.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.61.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.62.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.62.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.62.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.62.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.62.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.62.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.62.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.62.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.62.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.62.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.62.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.62.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.62.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.62.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.62.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.62.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.63.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.63.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.63.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.63.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.63.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.63.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.63.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.63.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.63.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.63.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.63.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.63.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.63.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.63.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.63.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.63.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.64.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.64.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.64.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.64.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.64.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.64.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.64.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.64.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.64.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.64.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.64.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.64.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.64.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.64.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.64.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.64.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.65.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.65.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.65.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.65.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.65.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.65.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.65.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.65.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.65.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.65.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.65.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.65.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.65.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.65.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.65.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.65.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.66.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.66.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.66.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.66.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.66.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.66.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.66.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.66.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.66.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.66.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.66.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.66.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.66.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.66.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.66.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.66.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.67.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.67.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.67.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.67.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.67.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.67.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.67.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.67.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.67.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.67.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.67.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.67.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.67.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.67.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.67.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.67.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.68.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.68.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.68.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.68.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.68.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.68.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.68.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.68.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.68.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.68.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.68.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.68.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.68.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.68.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.68.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.68.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.69.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.69.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.69.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.69.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.69.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.69.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.69.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.69.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.69.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.69.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.69.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.69.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.69.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.69.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.69.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.69.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.70.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.70.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.70.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.70.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.70.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.70.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.70.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.70.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.70.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.70.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.70.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.70.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.70.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.70.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.70.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.70.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.71.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.71.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.71.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.71.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.71.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.71.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.71.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.71.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.71.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.71.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.71.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.71.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.71.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.71.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.71.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.71.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.72.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.72.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.72.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.72.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.72.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.72.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.72.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.72.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.72.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.72.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.72.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.72.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.72.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.72.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.72.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.72.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.73.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.73.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.73.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.73.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.73.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.73.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.73.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.73.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.73.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.73.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.73.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.73.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.73.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.73.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.73.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.73.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.74.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.74.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.74.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.74.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.74.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.74.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.74.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.74.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.74.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.74.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.74.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.74.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.74.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.74.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.74.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.74.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.75.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.75.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.75.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.75.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.75.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.75.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.75.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.75.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.75.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.75.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.75.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.75.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.75.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.75.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.75.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.75.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.76.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.76.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.76.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.76.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.76.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.76.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.76.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.76.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.76.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.76.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.76.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.76.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.76.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.76.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.76.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.76.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.77.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.77.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.77.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.77.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.77.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.77.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.77.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.77.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.77.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.77.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.77.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.77.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.77.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.77.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.77.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.77.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.78.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.78.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.78.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.78.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.78.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.78.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.78.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.78.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.78.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.78.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.78.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.78.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.78.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.78.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.78.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.78.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.79.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.79.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.79.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.79.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.79.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.79.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.79.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.79.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.79.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.79.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.79.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.79.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.79.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.79.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.79.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.79.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.80.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.80.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.80.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.80.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.80.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.80.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.80.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.80.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.80.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.80.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.80.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.80.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.80.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.80.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.80.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.80.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.81.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.81.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.81.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.81.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.81.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.81.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.81.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.81.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.81.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.81.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.81.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.81.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.81.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.81.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.81.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.81.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.82.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.82.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.82.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.82.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.82.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.82.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.82.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.82.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.82.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.82.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.82.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.82.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.82.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.82.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.82.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.82.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.83.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.83.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.83.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.83.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.83.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.83.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.83.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.83.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.83.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.83.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.83.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.83.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.83.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.83.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.83.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.83.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.84.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.84.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.84.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.84.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.84.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.84.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.84.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.84.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.84.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.84.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.84.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.84.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.84.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.84.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.84.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.84.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.85.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.85.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.85.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.85.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.85.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.85.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.85.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.85.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.85.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.85.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.85.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.85.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.85.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.85.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.85.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.85.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.86.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.86.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.86.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.86.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.86.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.86.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.86.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.86.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.86.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.86.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.86.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.86.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.86.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.86.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.86.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.86.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.87.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.87.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.87.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.87.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.87.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.87.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.87.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.87.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.87.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.87.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.87.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.87.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.87.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.87.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.87.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.87.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.88.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.88.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.88.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.88.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.88.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.88.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.88.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.88.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.88.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.88.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.88.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.88.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.88.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.88.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.88.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.88.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.89.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.89.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.89.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.89.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.89.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.89.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.89.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.89.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.89.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.89.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.89.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.89.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.89.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.89.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.89.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.89.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.90.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.90.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.90.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.90.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.90.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.90.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.90.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.90.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.90.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.90.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.90.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.90.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.90.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.90.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.90.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.90.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.91.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.91.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.91.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.91.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.91.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.91.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.91.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.91.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.91.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.91.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.91.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.91.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.91.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.91.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.91.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.91.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.92.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.92.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.92.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.92.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.92.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.92.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.92.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.92.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.92.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.92.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.92.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.92.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.92.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.92.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.92.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.92.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.93.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.93.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.93.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.93.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.93.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.93.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.93.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.93.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.93.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.93.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.93.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.93.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.93.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.93.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.93.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.93.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.94.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.94.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.94.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.94.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.94.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.94.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.94.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.94.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.94.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.94.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.94.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.94.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.94.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.94.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.94.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.94.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.95.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.95.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.95.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.95.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.95.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.95.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.95.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.95.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.95.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.95.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.95.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.95.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.95.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.95.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.95.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.95.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.96.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.96.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.96.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.96.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.96.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.96.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.96.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.96.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.96.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.96.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.96.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.96.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.96.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.96.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.96.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.96.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.97.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.97.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.97.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.97.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.97.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.97.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.97.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.97.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.97.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.97.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.97.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.97.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.97.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.97.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.97.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.97.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.98.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.98.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.98.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.98.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.98.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.98.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.98.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.98.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.98.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.98.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.98.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.98.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.98.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.98.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.98.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.98.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.99.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.99.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.99.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.99.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.99.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.99.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.99.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.99.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.99.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.99.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.99.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.99.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.99.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.99.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.99.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.99.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.100.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.100.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.100.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.100.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.100.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.100.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.100.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.100.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.100.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.100.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.100.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.100.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.100.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.100.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.100.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.100.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.101.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.101.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.101.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.101.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.101.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.101.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.101.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.101.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.101.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.101.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.101.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.101.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.101.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.101.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.101.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.101.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.102.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.102.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.102.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.102.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.102.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.102.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.102.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.102.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.102.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.102.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.102.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.102.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.102.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.102.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.102.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.102.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.103.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.103.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.103.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.103.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.103.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.103.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.103.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.103.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.103.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.103.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.103.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.103.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.103.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.103.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.103.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.103.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.104.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.104.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.104.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.104.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.104.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.104.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.104.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.104.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.104.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.104.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.104.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.104.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.104.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.104.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.104.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.104.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.105.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.105.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.105.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.105.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.105.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.105.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.105.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.105.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.105.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.105.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.105.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.105.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.105.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.105.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.105.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.105.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.106.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.106.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.106.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.106.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.106.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.106.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.106.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.106.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.106.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.106.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.106.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.106.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.106.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.106.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.106.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.106.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.107.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.107.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.107.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.107.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.107.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.107.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.107.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.107.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.107.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.107.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.107.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.107.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.107.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.107.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.107.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.107.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.108.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.108.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.108.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.108.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.108.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.108.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.108.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.108.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.108.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.108.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.108.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.108.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.108.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.108.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.108.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.108.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.109.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.109.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.109.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.109.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.109.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.109.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.109.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.109.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.109.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.109.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.109.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.109.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.109.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.109.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.109.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.109.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.110.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.110.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.110.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.110.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.110.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.110.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.110.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.110.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.110.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.110.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.110.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.110.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.110.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.110.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.110.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.110.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.111.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.111.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.111.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.111.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.111.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.111.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.111.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.111.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.111.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.111.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.111.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.111.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.111.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.111.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.111.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.111.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.112.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.112.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.112.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.112.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.112.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.112.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.112.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.112.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.112.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.112.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.112.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.112.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.112.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.112.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.112.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.112.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.113.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.113.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.113.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.113.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.113.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.113.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.113.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.113.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.113.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.113.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.113.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.113.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.113.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.113.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.113.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.113.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.114.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.114.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.114.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.114.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.114.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.114.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.114.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.114.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.114.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.114.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.114.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.114.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.114.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.114.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.114.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.114.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.115.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.115.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.115.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.115.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.115.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.115.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.115.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.115.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.115.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.115.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.115.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.115.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.115.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.115.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.115.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.115.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.116.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.116.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.116.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.116.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.116.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.116.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.116.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.116.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.116.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.116.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.116.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.116.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.116.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.116.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.116.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.116.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.117.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.117.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.117.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.117.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.117.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.117.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.117.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.117.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.117.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.117.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.117.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.117.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.117.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.117.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.117.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.117.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.118.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.118.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.118.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.118.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.118.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.118.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.118.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.118.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.118.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.118.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.118.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.118.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.118.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.118.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.118.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.118.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.119.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.119.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.119.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.119.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.119.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.119.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.119.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.119.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.119.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.119.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.119.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.119.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.119.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.119.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.119.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.119.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.120.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.120.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.120.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.120.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.120.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.120.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.120.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.120.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.120.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.120.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.120.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.120.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.120.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.120.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.120.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.120.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.121.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.121.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.121.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.121.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.121.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.121.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.121.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.121.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.121.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.121.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.121.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.121.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.121.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.121.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.121.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.121.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.122.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.122.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.122.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.122.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.122.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.122.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.122.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.122.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.122.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.122.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.122.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.122.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.122.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.122.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.122.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.122.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.123.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.123.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.123.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.123.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.123.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.123.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.123.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.123.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.123.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.123.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.123.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.123.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.123.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.123.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.123.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.123.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.124.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.124.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.124.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.124.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.124.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.124.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.124.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.124.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.124.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.124.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.124.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.124.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.124.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.124.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.124.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.124.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.125.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.125.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.125.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.125.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.125.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.125.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.125.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.125.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.125.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.125.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.125.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.125.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.125.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.125.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.125.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.125.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.126.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.126.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.126.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.126.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.126.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.126.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.126.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.126.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.126.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.126.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.126.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.126.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.126.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.126.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.126.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.126.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.127.self_attn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.127.self_attn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.127.self_attn.q_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.127.self_attn.q_proj.bias	(2048,)	torch.float32
+encoder.layers.127.self_attn.k_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.127.self_attn.k_proj.bias	(2048,)	torch.float32
+encoder.layers.127.self_attn.v_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.127.self_attn.v_proj.bias	(2048,)	torch.float32
+encoder.layers.127.self_attn.output_proj.weight	(2048, 2048)	torch.float32
+encoder.layers.127.self_attn.output_proj.bias	(2048,)	torch.float32
+encoder.layers.127.ffn_layer_norm.weight	(2048,)	torch.float32
+encoder.layers.127.ffn_layer_norm.bias	(2048,)	torch.float32
+encoder.layers.127.ffn.inner_proj.weight	(8192, 2048)	torch.float32
+encoder.layers.127.ffn.inner_proj.bias	(8192,)	torch.float32
+encoder.layers.127.ffn.output_proj.weight	(2048, 8192)	torch.float32
+encoder.layers.127.ffn.output_proj.bias	(2048,)	torch.float32
+encoder.layer_norm.weight	(2048,)	torch.float32
+encoder.layer_norm.bias	(2048,)	torch.float32
+encoder_proj.weight	(4096, 2048)	torch.float32
+encoder_proj.bias	(4096,)	torch.float32
+text_frontend.weight	(10289, 4096)	torch.float32
+llama_decoder.layers.0.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.0.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.0.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.0.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.0.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.0.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.0.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.0.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.0.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.1.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.1.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.1.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.1.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.1.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.1.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.1.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.1.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.1.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.2.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.2.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.2.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.2.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.2.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.2.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.2.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.2.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.2.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.3.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.3.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.3.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.3.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.3.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.3.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.3.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.3.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.3.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.4.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.4.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.4.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.4.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.4.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.4.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.4.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.4.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.4.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.5.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.5.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.5.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.5.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.5.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.5.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.5.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.5.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.5.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.6.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.6.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.6.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.6.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.6.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.6.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.6.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.6.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.6.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.7.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.7.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.7.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.7.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.7.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.7.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.7.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.7.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.7.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.8.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.8.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.8.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.8.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.8.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.8.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.8.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.8.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.8.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.9.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.9.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.9.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.9.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.9.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.9.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.9.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.9.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.9.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.10.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.10.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.10.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.10.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.10.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.10.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.10.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.10.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.10.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layers.11.self_attn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.11.self_attn.q_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.11.self_attn.k_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.11.self_attn.v_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.11.self_attn.output_proj.weight	(4096, 4096)	torch.float32
+llama_decoder.layers.11.ffn_layer_norm.weight	(4096,)	torch.float32
+llama_decoder.layers.11.ffn.gate_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.11.ffn.inner_proj.weight	(2816, 4096)	torch.float32
+llama_decoder.layers.11.ffn.output_proj.weight	(4096, 2816)	torch.float32
+llama_decoder.layer_norm.weight	(4096,)	torch.float32
+final_proj.weight	(10288, 4096)	torch.float32
+lang_embeddings.weight	(1694, 4096)	torch.float32

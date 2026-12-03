@@ -1,0 +1,150 @@
+[
+  {
+    "path": "fw-large-v3-spen-dev10/config.json",
+    "sha256_prefix": "f277d9390e65"
+  },
+  {
+    "path": "fw-large-v3-spen-dev10/model.bin",
+    "sha256_prefix": "03ddeda67efa"
+  },
+  {
+    "path": "fw-large-v3-spen-dev10/preprocessor_config.json",
+    "sha256_prefix": "7115dbee2f5e"
+  },
+  {
+    "path": "fw-large-v3-spen-dev10/tokenizer.json",
+    "sha256_prefix": "5c1bf30c9e71"
+  },
+  {
+    "path": "fw-large-v3-spen-dev10/vocabulary.json",
+    "sha256_prefix": "697ee5a65726"
+  },
+  {
+    "path": "fw-large-v3-spen-s1/config.json",
+    "sha256_prefix": "f277d9390e65"
+  },
+  {
+    "path": "fw-large-v3-spen-s1/model.bin",
+    "sha256_prefix": "614357f00e54"
+  },
+  {
+    "path": "fw-large-v3-spen-s1/preprocessor_config.json",
+    "sha256_prefix": "7115dbee2f5e"
+  },
+  {
+    "path": "fw-large-v3-spen-s1/tokenizer.json",
+    "sha256_prefix": "5c1bf30c9e71"
+  },
+  {
+    "path": "fw-large-v3-spen-s1/vocabulary.json",
+    "sha256_prefix": "697ee5a65726"
+  },
+  {
+    "path": "fw-large-v3-spen-v2b/config.json",
+    "sha256_prefix": "a9306624f5ec"
+  },
+  {
+    "path": "fw-large-v3-spen-v2b/model.bin",
+    "sha256_prefix": "f48119f43938"
+  },
+  {
+    "path": "fw-large-v3-spen-v2b/preprocessor_config.json",
+    "sha256_prefix": "654cf18d3e16"
+  },
+  {
+    "path": "fw-large-v3-spen-v2b/tokenizer.json",
+    "sha256_prefix": "8fd984546562"
+  },
+  {
+    "path": "fw-large-v3-spen-v2b/vocabulary.json",
+    "sha256_prefix": "c69260f2ab26"
+  },
+  {
+    "path": "fw-large-v3-turbo-spen-ft/config.json",
+    "sha256_prefix": "27ec8ecb8ba0"
+  },
+  {
+    "path": "fw-large-v3-turbo-spen-ft/model.bin",
+    "sha256_prefix": "a26bdb48867e"
+  },
+  {
+    "path": "fw-large-v3-turbo-spen-ft/preprocessor_config.json",
+    "sha256_prefix": "7115dbee2f5e"
+  },
+  {
+    "path": "fw-large-v3-turbo-spen-ft/tokenizer.json",
+    "sha256_prefix": "5c1bf30c9e71"
+  },
+  {
+    "path": "fw-large-v3-turbo-spen-ft/vocabulary.json",
+    "sha256_prefix": "697ee5a65726"
+  },
+  {
+    "path": "omni-ctc-1b-spen-oall/config.json",
+    "sha256_prefix": "7768c97874f7"
+  },
+  {
+    "path": "omni-ctc-1b-spen-oall/lit_preproc.json",
+    "sha256_prefix": "3a8cb744ea6e"
+  },
+  {
+    "path": "omni-ctc-1b-spen-oall/lit_vocab.json",
+    "sha256_prefix": "8b602002b2d4"
+  },
+  {
+    "path": "omni-ctc-1b-spen-oall/model.safetensors",
+    "sha256_prefix": "7632699c86df"
+  },
+  {
+    "path": "parakeet-tdt-0.6b-v3-onnx/README.md",
+    "sha256_prefix": "95d330fef107"
+  },
+  {
+    "path": "parakeet-tdt-0.6b-v3-onnx/config.json",
+    "sha256_prefix": "666903c76b97"
+  },
+  {
+    "path": "parakeet-tdt-0.6b-v3-onnx/decoder_joint-model.onnx",
+    "sha256_prefix": "e978ddf66885"
+  },
+  {
+    "path": "parakeet-tdt-0.6b-v3-onnx/encoder-model.onnx",
+    "sha256_prefix": "98a74b21b4cc"
+  },
+  {
+    "path": "parakeet-tdt-0.6b-v3-onnx/encoder-model.onnx.data",
+    "sha256_prefix": "9a22d372c514"
+  },
+  {
+    "path": "parakeet-tdt-0.6b-v3-onnx/vocab.txt",
+    "sha256_prefix": "d58544679ea4"
+  },
+  {
+    "path": "qwen3-asr-1.7b/README.md",
+    "sha256_prefix": "5058416891bc"
+  },
+  {
+    "path": "qwen3-asr-1.7b/chat_template.json",
+    "sha256_prefix": "75a8cfca24f0"
+  },
+  {
+    "path": "qwen3-asr-1.7b/config.json",
+    "sha256_prefix": "2e74a751548b"
+  },
+  {
+    "path": "qwen3-asr-1.7b/generation_config.json",
+    "sha256_prefix": "1da527824d81"
+  },
+  {
+    "path": "qwen3-asr-1.7b/merges.txt",
+    "sha256_prefix": "8831e4f1a044"
+  },
+  {
+    "path": "qwen3-asr-1.7b/model-00001-of-00002.safetensors",
+    "sha256_prefix": "a4cd1f1a04d9"
+  },
+  {
+    "path": "qwen3-asr-1.7b/model-00002-of-00002.safetensors",
+    "sha256_prefix": "6e0b9d9e09e2"
+  }
+]

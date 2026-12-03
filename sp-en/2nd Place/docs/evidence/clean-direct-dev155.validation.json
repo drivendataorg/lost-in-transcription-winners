@@ -1,0 +1,42 @@
+{
+  "complete_fusion": true,
+  "successful_vad_redecodes": {},
+  "clips": 155,
+  "log_sha256": "9333ff300bda758ba6f8d2b068a9361e1360171b308593d47201da9c372860e1",
+  "predictions_sha256": "f43c878d14193413bdbe09fe91c56933db20ad70926c3602bfc8615febb09af8",
+  "return_code": 0,
+  "model_validation": {
+    "mode": "original_full_sha256",
+    "files": 41
+  },
+  "source_profile": "original-3378",
+  "cuda_library_validation": {
+    "distribution": "nvidia-cudnn-cu12",
+    "version": "9.24.0.43",
+    "all_wheel_library_hashes_match": true,
+    "reference_payload_identical": true,
+    "libraries": {
+      "libcudnn.so.9": "0f43113ec6b171f93236560541f3b95104fed2516b19000a0e7047a5cc12f8ee",
+      "libcudnn_adv.so.9": "6007f67989b1ac8d5bbd7129fa6200ba4ae4b5c0558a4dfe4d50c19ee59569cb",
+      "libcudnn_cnn.so.9": "2b78023b42c8c82018f01dc9f94fe29ec9ba350580dd53b1750501dcb2a34ecf",
+      "libcudnn_engines_precompiled.so.9": "c70e63247cdc14311b8b2efad0eb79674dd7297c27f9f23466ae4214cd415145",
+      "libcudnn_engines_runtime_compiled.so.9": "35ec33cfd4f42c6240d18d141d52af4cf9cafdae2bc9ba292390bbbfded7a172",
+      "libcudnn_engines_tensor_ir.so.9": "cca873cbd32645e7011a5272d9032827ebdb632166a063a1a1a96ea6831fbeb0",
+      "libcudnn_ext.so.9": "920c0fe6b74fe6a8eed85faa446230e1a555b8afc02e03638a0dfa264b4ae7be",
+      "libcudnn_graph.so.9": "dac0584e8f279e910bff4241e28b56efd399898038a5c94a0b6338bc9bc41d13",
+      "libcudnn_heuristic.so.9": "b4e69e7b97da5bd825f169f6d108fe71dc0352e99e9a0ffc7200401830c297cf",
+      "libcudnn_ops.so.9": "8b51427d9807335c5873e74a40425989a20dd74af0332c90449cf19853cf8013"
+    }
+  },
+  "inference_code_sha256": {
+    "main.py": "9c5effa2dfac7ba35a2e4e9f7b3b2a5e4bc79b8cbc2d1364fe4002eaec921dbf",
+    "postproc.py": "77e048be4aeff3baba45131a5fcbac6a91e9a03a4f2b736c9a0014f6b8fa0374",
+    "rover.py": "d47ed8994c64f75886e7e978bf1cf3fa346b03ff9ce689c222ea1802a6be6ffa",
+    "textnorm.py": "da96bb5fa7c06026fed946b09303326bc30f3c1d279aa2986732ad61951e3dc9",
+    "sub_config.json": "df9a9f7c8865d582886c719c69ae4f891cdc811913c5c5182be56bd099837473",
+    "cn_fuse.py": "31f5fa1ac69a28829191be9dac9be386155ee3f932016bbeab934374ecc8dc13",
+    "parakeet_worker.py": "a5ecacd4bc9bc9bf6a50b32d49887258855180f91e21741e84dc00f9e8688296",
+    "omni_decoding.py": "ddd999827fa7c960e3cde5e6403b74a23d9f92a0ae4a7e785bdc32f7d0948617",
+    "lit_audio.py": "886c0bae257c0e5c921f7910dcccc3fe51db5c8a3ea04945369441295ad0430b"
+  }
+}

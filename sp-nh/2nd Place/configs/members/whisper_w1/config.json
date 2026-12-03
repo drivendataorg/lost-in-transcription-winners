@@ -1,0 +1,85 @@
+{
+  "recipe_id": "recipe_e2c1f243",
+  "recipe": {
+    "ortho_recipe": "A",
+    "ortho_version": "2026-09-13.1",
+    "sample_rate": 16000,
+    "max_train_seconds": 30.0,
+    "split_seed": 20260913,
+    "val_per_variety": {
+      "azz": 5,
+      "nhw": 1,
+      "nhi": "all"
+    },
+    "dev_train_repeat": 3,
+    "dev_train_repeat_per_variety": {
+      "azz": 20,
+      "nhw": 10
+    },
+    "use_tetel_splits": [
+      "train",
+      "test"
+    ],
+    "drop_empty_text": true,
+    "heldout_speaker": {},
+    "augment_repeats": false,
+    "augment_speed_range": [
+      0.9,
+      1.1
+    ],
+    "augment_pitch_semitones": 2.0,
+    "augment_seed": 20260921,
+    "crossvar_max_rows": 0,
+    "extra_sources": {
+      "huasteca_asr": 18.0,
+      "zacatlan_asr": 14.0
+    },
+    "recipe_id": "recipe_e2c1f243"
+  },
+  "model_id": "openai/whisper-large-v3",
+  "epochs": 2,
+  "batch_size": 16,
+  "grad_accum": 1,
+  "lr": 0.0005,
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj",
+    "fc1",
+    "fc2"
+  ],
+  "gradient_checkpointing": true,
+  "max_label_length": 448,
+  "eval_steps": 1493,
+  "eval_batch_size": 8,
+  "eval_num_beams": 1,
+  "eval_max_new_tokens": 220,
+  "max_train_samples": null,
+  "eval_max_samples": null,
+  "num_workers": 4,
+  "log_every": 25,
+  "resume_run": null,
+  "code_fingerprint": "48eddb27ce3d5807",
+  "git_sha": "nogit",
+  "run_id": "20260930-024315_d9b2f2",
+  "device": "NVIDIA A100 80GB PCIe",
+  "n_train_rows": 23881,
+  "n_val_rows": 142,
+  "total_steps": 2986,
+  "steps_per_epoch": 1493,
+  "warmup_steps": 149,
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "4.57.6",
+    "peft": "0.21.1",
+    "accelerate": "1.15.0",
+    "jiwer": "4.0.0",
+    "librosa": "1.0.0"
+  }
+}

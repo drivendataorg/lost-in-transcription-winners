@@ -1,0 +1,7 @@
+# Local client for the training pipeline (TRAINING.md). Every heavy step runs as a Modal app;
+# each app pins its own container image inside its .py file (Python 3.11 + omnilingual-asr
+# 0.2.0 + torch 2.8.0 for the omniASR CTC jobs, Python 3.12 + transformers 4.57.6 with
+# torch 2.14.0 for Whisper and packaging and torch 2.11.0 for w2v-BERT, a source-built KenLM
+# for the LM job).
+# Locally you only need the Modal client and the standard library.
+modal==1.2.4

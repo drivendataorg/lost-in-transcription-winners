@@ -1,0 +1,55 @@
+{
+  "whisper_common": {
+    "base": "openai/whisper-large-v3",
+    "steps": 300,
+    "batch": 4,
+    "accum": 8,
+    "lr": 0.0001,
+    "rank": 32,
+    "alpha": 16,
+    "prompt_frac": 0.5,
+    "label_smoothing": 0.1,
+    "exclude_convos": [
+      "herring1",
+      "sastre3",
+      "zeledon9",
+      "herring14"
+    ]
+  },
+  "v2b": {
+    "seed": 0,
+    "dev_repeat": 5,
+    "adapter": "v2b_dev5_s0",
+    "status": "reference training recipe"
+  },
+  "s1": {
+    "seed": 1,
+    "dev_repeat": 5,
+    "adapter": "v2b_dev5_s1",
+    "status": "reference training recipe"
+  },
+  "dev10": {
+    "seed": 0,
+    "dev_repeat": 10,
+    "adapter": "v2b_dev10",
+    "status": "reference training recipe"
+  },
+  "turbo": {
+    "base": "openai/whisper-large-v3-turbo",
+    "seed": 0,
+    "dev_repeat": 5,
+    "adapter": "turbo_all",
+    "status": "seed from trainer default; verify against original train log"
+  },
+  "omni": {
+    "base": "omniASR-CTC-1B-v2",
+    "seed": 42,
+    "steps": 1600,
+    "checkpoint": "last",
+    "lr": 5e-05,
+    "lr_head": 0.001,
+    "optimizer": "AdamW8bit",
+    "dev_repeat": 5,
+    "status": "original lit_train_info.json"
+  }
+}

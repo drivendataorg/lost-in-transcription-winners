@@ -1,0 +1,72 @@
+{
+  "recipe_id": "recipe_e0008b88",
+  "recipe": {
+    "ortho_recipe": "A",
+    "ortho_version": "2026-09-13.1",
+    "sample_rate": 16000,
+    "max_train_seconds": 30.0,
+    "split_seed": 20260913,
+    "val_per_variety": {
+      "azz": 5,
+      "nhw": 1,
+      "nhi": "all"
+    },
+    "dev_train_repeat": 3,
+    "dev_train_repeat_per_variety": {
+      "azz": 20,
+      "nhw": 42
+    },
+    "use_tetel_splits": [
+      "train",
+      "test"
+    ],
+    "drop_empty_text": true,
+    "recipe_id": "recipe_e0008b88"
+  },
+  "model_id": "openai/whisper-large-v3",
+  "epochs": 6,
+  "batch_size": 16,
+  "grad_accum": 1,
+  "lr": 0.0005,
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj",
+    "fc1",
+    "fc2"
+  ],
+  "gradient_checkpointing": true,
+  "max_label_length": 448,
+  "eval_steps": 495,
+  "eval_batch_size": 8,
+  "eval_num_beams": 1,
+  "eval_max_new_tokens": 220,
+  "max_train_samples": null,
+  "eval_max_samples": null,
+  "num_workers": 4,
+  "log_every": 25,
+  "resume_run": "20260920-083632_80e682",
+  "code_fingerprint": "ecd5143b09b756b4",
+  "git_sha": "nogit",
+  "run_id": "20260920-083632_80e682",
+  "device": "NVIDIA A100-SXM4-80GB",
+  "n_train_rows": 7917,
+  "n_val_rows": 142,
+  "total_steps": 2970,
+  "steps_per_epoch": 495,
+  "warmup_steps": 148,
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "4.57.6",
+    "peft": "0.20.0",
+    "accelerate": "1.15.0",
+    "jiwer": "4.0.0",
+    "librosa": "1.0.0"
+  }
+}

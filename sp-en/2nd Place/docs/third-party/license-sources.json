@@ -1,0 +1,22 @@
+{
+  "retrieved": "2026-10-29",
+  "files": {
+    "Apache-2.0.txt": {
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/Apache-2.0.txt",
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    "Whisper-MIT.txt": {
+      "url": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+      "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d"
+    },
+    "CC-BY-4.0.txt": {
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-4.0.txt",
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    "Silero-MIT.txt": {
+      "url": "https://raw.githubusercontent.com/snakers4/silero-vad/master/LICENSE",
+      "sha256": "2e63e9a38b6e8fc0c7bc37ce174caca1862870856c6daf5697cfb785e925520b"
+    }
+  },
+  "onnx_asr_notice": "original original bundle copy; unchanged"
+}

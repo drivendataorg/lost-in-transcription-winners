@@ -1,0 +1,7 @@
+# Command-line tools, installed from PyPI by env/setup_env.sh (no system packages, no sudo).
+# Pinned with hashes; installed with: uv pip install --require-hashes --no-deps -r env/tools_requirements.txt
+#
+# ffmpeg-binaries 1.1.0 = static ffmpeg + ffprobe 6.0 (johnvansickle build, GPL-3.0; includes libopus), used by
+# scripts/opus_channel_copy.py, scripts/segment_long_audio.py and the audio decoders.
+ffmpeg-binaries==1.1.0 \
+    --hash=sha256:b8a6d67f5895a8a105e25746db3bb3a4d6b76629cde22814f9866fd9af76a399

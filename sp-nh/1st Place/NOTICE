@@ -1,0 +1,27 @@
+NOTICE — Lost in Transcription: Spanish–Nahuatl track (submission id-3313, "v35")
+
+Spanish word lists: leksikon_spa.json and spa_kuat.json (in the submission archive)
+
+These word lists are partly derived from the data of wordfreq by Robyn Speer
+(https://github.com/rspeer/wordfreq). The wordfreq data is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0,
+https://creativecommons.org/licenses/by-sa/4.0/). The full licence text is in LICENSES/CC-BY-SA-4.0.txt.
+Accordingly, these two derived word lists are distributed under CC BY-SA 4.0.
+
+Changes: leksikon_spa.json = the Spanish words of the competition's Western Sierra Puebla
+(Tetelancingo) data plus the words among the 80,000 most frequent Spanish words in wordfreq whose
+Zipf frequency is at least 3.5. spa_kuat.json = the words that the Tetelancingo data tags as Nahuatl
+and whose wordfreq Spanish Zipf frequency is at least 4.5. Both are stored as plain JSON word lists;
+no frequency values are included (built by jobs/ft_omni/konvensi.py).
+
+wordfreq credits its data to these sources, which we credit as well:
+- Google Books Ngrams (http://books.google.com/ngrams)
+- The Leeds Internet Corpus, from the University of Leeds Centre for Translation Studies
+- Wikipedia, the free encyclopedia (http://www.wikipedia.org)
+- ParaCrawl, a multilingual web crawl (https://paracrawl.eu)
+- OPUS OpenSubtitles 2018 (http://opus.nlpl.eu/OpenSubtitles.php), originating from OpenSubtitles (http://www.opensubtitles.org/)
+- SUBTLEX word lists by Marc Brysbaert et al. (http://crr.ugent.be/programs-data/subtitle-frequencies), freely available
+- Twitter (statistics only; no content is republished)
+
+The rest of this solution's own code is licensed under the Mozilla Public License 2.0 (LICENSE).
+Third-party models and data are listed in THIRD_PARTY_NOTICES.md.

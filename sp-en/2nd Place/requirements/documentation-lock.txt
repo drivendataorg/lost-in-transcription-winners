@@ -1,0 +1,7 @@
+reportlab==4.4.9
+pypdf==6.10.0
+pypdfium2==5.14.0
+pillow==12.3.0
+charset-normalizer==3.5.2
+pygments==2.19.2
+fonttools==4.60.1

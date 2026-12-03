@@ -1,0 +1,15 @@
+{
+  "arch": "w2v-bert-2.0",
+  "recipe_id": "recipe_3f9836a9",
+  "lr": 5e-05,
+  "max_steps": 6000,
+  "max_batch_seconds": 400.0,
+  "seed": 20260930,
+  "final_mode": true,
+  "tag": "F5-w2vbert-final-alldev",
+  "vocab_size": 63,
+  "train_rows": 57529,
+  "run_id": "20260930-180918_19135e",
+  "model_card": "w2v-bert-2.0",
+  "tokenizer_name": "own-char-vocab"
+}

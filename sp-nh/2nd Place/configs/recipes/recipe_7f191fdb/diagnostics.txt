@@ -1,0 +1,43 @@
+recipe_id: recipe_7f191fdb
+ortho_recipe: A (version 2026-09-13.1)
+
+train rows: 18577 (incl. dev oversampling x3)
+val rows:   142
+train hours: 30.19
+val hours:   0.74
+train by variety: {'nhi': 11766, 'nlv': 4941, 'nhw': 680, 'azz': 1190}
+val by variety:   {'nhw': 48, 'azz': 43, 'nhi': 51}
+
+stats: {'tetel_total': 2681, 'tetel_dropped_long': 0, 'tetel_dropped_empty': 0, 'dev_train': 187, 'dev_val': 142, 'dev_dropped_long_train': 8, 'audio_converted': 3018, 'audio_cached': 0, 'audio_failed': 3, 'crossvar_total': 0, 'crossvar_dropped_long': 0, 'crossvar_dropped_empty': 0, 'extra_zacatlan_asr_mdc': {'total': 9282, 'dropped_empty': 191, 'dropped_long': 1, 'dropped_bad_time': 2, 'dropped_duplicate_id': 0, 'overlay_applied': 0, 'eligible': 9088, 'kept': 9088, 'kept_hours': 13.92}, 'extra_zongolica_asr': {'total': 9912, 'dropped_empty': 491, 'dropped_long': 4, 'dropped_bad_time': 4, 'dropped_duplicate_id': 9, 'overlay_applied': 0, 'eligible': 9404, 'kept': 4941, 'kept_hours': 8.0}}
+
+ORTHOGRAPHY CHECK - mapped training text should look like the dev target:
+  tetel (mapped)  (per 1000 chars)
+    /k/   k= 63.70   qu=  2.26   c[aou]=  4.77
+    /w/   u= 37.94   hu=  0.40   w=  0.01
+    /s/   s= 36.10   z=  1.28   c[ei]=  2.38
+    /h/   j= 35.14   h(not hu)= 10.99
+    affr  ts=  4.61   tz=  0.02
+  zacatlan_asr_mdc (mapped)  (per 1000 chars)
+    /k/   k= 69.77   qu=  1.04   c[aou]=  2.34
+    /w/   u= 35.28   hu=  0.16   w=  0.00
+    /s/   s= 34.84   z=  0.70   c[ei]=  0.86
+    /h/   j= 39.18   h(not hu)= 13.67
+    affr  ts=  6.98   tz=  0.10
+  zongolica_asr (mapped)  (per 1000 chars)
+    /k/   k= 74.21   qu=  1.16   c[aou]=  3.16
+    /w/   u= 27.77   hu=  0.69   w=  0.00
+    /s/   s= 38.62   z=  0.68   c[ei]=  1.05
+    /h/   j= 45.80   h(not hu)= 12.20
+    affr  ts=  8.20   tz=  0.07
+  val = dev (target)  (per 1000 chars)
+    /k/   k= 57.05   qu=  4.78   c[aou]=  3.09
+    /w/   u= 39.54   hu=  0.18   w=  0.04
+    /s/   s= 43.66   z=  0.85   c[ei]=  3.53
+    /h/   j= 24.94   h(not hu)= 13.76
+    affr  ts=  5.44   tz=  0.00
+  all train text  (per 1000 chars)
+    /k/   k= 69.77   qu=  1.38   c[aou]=  2.78
+    /w/   u= 35.19   hu=  0.32   w=  0.00
+    /s/   s= 37.74   z=  0.73   c[ei]=  1.28
+    /h/   j= 38.11   h(not hu)= 12.61
+    affr  ts=  6.83   tz=  0.06

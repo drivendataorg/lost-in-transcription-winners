@@ -1,0 +1,21 @@
+{
+  "profile": "original-3378",
+  "clean_source_archive": "clean-validation-source.zip",
+  "restored_model_files": 41,
+  "model_payload_full_hashes_match": true,
+  "package_outer_entries": 28,
+  "package_crc_passed": true,
+  "new_package_sha256": "68a406e0219129fbbf87cf40435ef90c8759f7525e537b5e1825d723c74de956",
+  "new_package_bytes": 20063087162,
+  "runtime_public_commit": "3087188064b854edb72115fa8602d5b392bd7d44",
+  "runtime_local_image_id": "sha256:70c8b43438def0c466941b185615974b80b7bba9b40d5dfbafcd2283ec26ddbd",
+  "historical_image_identity_known": false,
+  "network": "none",
+  "physical_audio_copies": true,
+  "external_model_cache_mounted": false,
+  "official_dev155_complete_fusion": true,
+  "dev155_predictions_equal_reference": true,
+  "inference_seconds": 473.6,
+  "timing_scope": "decoder main only; archive extraction and Docker startup excluded",
+  "private_test_reevaluated": false
+}

@@ -1,0 +1,9 @@
+# FLEURS — Javanese (jv_id) and Indonesian (id_id) read speech, training subset used by UHM for Lost In Transcription IN-JV
+
+**What it is.** The Javanese (`jv_id`) and Indonesian (`id_id`) train splits of FLEURS (Few-shot Learning Evaluation of Universal Representations of Speech; Conneau, Ma, Khanuja, Zhang, Axelrod, Dalmia, Riesa, Rivera, Bapna, 2022), read Wikipedia sentences recorded by native speakers. Original: Hugging Face `google/fleurs` (https://huggingface.co/datasets/google/fleurs).
+**Licence.** CC BY 4.0 (dataset card). Attribution: Google / the FLEURS authors.
+**What we used.** 2787 jv_id + 2579 id_id clips listed (19.30 h); 12 of them are longer than 30 s and were dropped by the trainer, so 5354 clips / 19.18 h were trained on. Rows listed in `manifest.tsv` (original file name, duration, transcript as distributed). `SHA256SUMS` lists the 16 kHz WAV files we hold.
+**Preparation.** Downloaded 2026-08-28 (`scripts/prepare_open_manifests.py`). All audio was decoded to 16 kHz mono PCM-16 WAV; clips longer than 30 s were excluded from training (the trainer's `--max-duration 30` filter). Targets pass through the competition's own normaliser (`training/text_norm.py`, identical to the official `score.py`) with Javanese diacritic folding at load time. The source was used once (×1) in the breadth stage of the two-stage curriculum and once in the focus stage; the breadth stage additionally saw a 24 kbps Opus (voip) re-encoded copy of every clip to match the WhatsApp channel of the test data.
+**How to obtain.** From the Hugging Face dataset above; this listing holds metadata only.
+**Context.** Lost In Transcription: Indonesian-Javanese Track (Mozilla Data Collective / DrivenData, Sept–Oct 2026); prize-finalist submission id-3284 (University of Hawaii at Manoa).
+**Contact.** Samuel Watson, University of Hawaii at Manoa

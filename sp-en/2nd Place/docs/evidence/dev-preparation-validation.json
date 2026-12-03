@@ -1,0 +1,10 @@
+{
+  "clips": 155,
+  "all_audio_sha256_equal": true,
+  "reference_csv_byte_identical": true,
+  "reference_csv_sha256": "b023d630fa4cec4d907d84d15705c6aa69f846786852918a995259f6bfc45201",
+  "input_order_equal": true,
+  "role": "dev-seen",
+  "raw_metadata_sha256": "9dcaef7a5f393f6ad388f6936c6d116fd98422146db9a32a46534c40e6813b45",
+  "training_and_evaluation_quote_conventions_separate": true
+}

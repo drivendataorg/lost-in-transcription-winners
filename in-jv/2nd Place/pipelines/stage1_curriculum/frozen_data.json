@@ -1,0 +1,553 @@
+{
+  "audio_index_sha256": "70c588011d2726ca4ecf8d4fa82aa17a6095f89f186f88d256c91ce064ecace2",
+  "content_overlap_rows": {
+    "lumajang__tts": 700,
+    "semarang__tts": 700
+  },
+  "cvjv_extra_omitted_rows": 185,
+  "license_receipt_sha256": "0ec9ab1ff1f341a3b3780f38fa3f88d79cacbf05b0f3f9e1aa28db06daeecb23",
+  "normalization": "raw copied targets; trainer normalize_text then fold_diacritics exactly once",
+  "normalizer_sha256": "63d72c55b987861d09b028ba164d92c2c65f6c366aff7b418a5f1db568791e3b",
+  "projected_pcm16_bytes": 14496781058,
+  "schema_version": 1,
+  "sources": {
+    "betawi": {
+      "audio_sequence_sha256": "ccba7165aae84e40bb00644b847d514a98dc81bfc79284a5ef6d91145d57bbe4",
+      "dropped": {},
+      "effective_hours": 3.4620137413194483,
+      "effective_rows": 620,
+      "hours": 3.4620137413194483,
+      "rows": 620,
+      "source_manifest_sha256": "16462769598ae7531f61f60850213c0da78a45aca75e6c17d69d5a12bca48764",
+      "unique_audio": 620
+    },
+    "cv_id": {
+      "audio_sequence_sha256": "9f7df892ab75c5d16262f9671817c4400c76f569f23745370d463e54885d095f",
+      "dropped": {},
+      "effective_hours": 27.725635786820714,
+      "effective_rows": 23276,
+      "hours": 27.725635786820714,
+      "rows": 23276,
+      "source_manifest_sha256": "8b27b5b7cd7bd4b0de33bed21bcfdcea18efc3de3e380c63b954381efd4df844",
+      "unique_audio": 23276
+    },
+    "cvjv": {
+      "audio_sequence_sha256": "2db159920a8b1790e7c5de233fa077d1a605aff04952fee53ca0b581c45428fe",
+      "dropped": {
+        "over30seconds": 36
+      },
+      "effective_hours": 0.9924554166666664,
+      "effective_rows": 185,
+      "hours": 1.327000416666667,
+      "rows": 221,
+      "source_manifest_sha256": "043779544ad0b7b0bd5fa1f1452799f807e2420aaa99b2b3caf5cebabaddd5e1",
+      "unique_audio": 221
+    },
+    "dev": {
+      "audio_sequence_sha256": "9d03390b0f2a22dde2321fa8f01e4f2b8517856dde0dcf0fb036f9d2c9e32120",
+      "dropped": {
+        "over30seconds": 37
+      },
+      "effective_hours": 2.243108333333334,
+      "effective_rows": 335,
+      "hours": 2.561710370370371,
+      "rows": 372,
+      "source_manifest_sha256": "a0c1bbe2c0b65d5fa89df06d17f2a3a44ea6bcce45c52a71028e48a724839d7d",
+      "unique_audio": 372
+    },
+    "errington": {
+      "audio_sequence_sha256": "13d1217a9d2545fc397945757977c560c6c8c57a894c9d263ede9288c1ec62f5",
+      "dropped": {},
+      "effective_hours": 0.9722194444444444,
+      "effective_rows": 213,
+      "hours": 0.9722194444444444,
+      "rows": 213,
+      "source_manifest_sha256": "5becc8beb0b9a2ad538b244dd564d4157252ebacf6af6541f77aabb898af02cb",
+      "unique_audio": 213
+    },
+    "fleurs_id": {
+      "audio_sequence_sha256": "a6eb02f839b5809b875d75b0315db1f32a288db68173b91767b6416df022e6c5",
+      "dropped": {
+        "over30seconds": 8
+      },
+      "effective_hours": 9.016849999999998,
+      "effective_rows": 2571,
+      "hours": 9.093566666666666,
+      "rows": 2579,
+      "source_manifest_sha256": "18b6af7d4c7813f62b2cf341677160110125fa9c2b9828b924535cf0874ded2c",
+      "unique_audio": 2579
+    },
+    "fleurs_jv": {
+      "audio_sequence_sha256": "31120a6b33cad709a1671c6e81b01a1acdf76a4fa47263ff05491bd490b6f590",
+      "dropped": {
+        "over30seconds": 4
+      },
+      "effective_hours": 10.164533333333335,
+      "effective_rows": 2783,
+      "hours": 10.204450000000001,
+      "rows": 2787,
+      "source_manifest_sha256": "429428c169c90625929dc3f49e914992ef67208dc9bd1680b1567ee52f441cda",
+      "unique_audio": 2787
+    },
+    "indo27": {
+      "audio_sequence_sha256": "e352fb882ccf3b1d59897b1d9583adfacf181d3a4655659f4b6efa45f29a6cab",
+      "dropped": {},
+      "effective_hours": 8.72103072916669,
+      "effective_rows": 7626,
+      "hours": 8.72103072916669,
+      "rows": 7626,
+      "source_manifest_sha256": "94c18ebfc42bf0e2624fd62018d9b174bd6e42a3b64c6d21f918256c600dc269",
+      "unique_audio": 7626
+    },
+    "jember": {
+      "audio_sequence_sha256": "112df1edce5e64e843a2b2d061dfdbe212f81b9126b8a07fb666ef175dc1a1f9",
+      "dropped": {},
+      "effective_hours": 10.156890017361258,
+      "effective_rows": 6467,
+      "hours": 10.156890017361258,
+      "rows": 6467,
+      "source_manifest_sha256": "830b19686dce05c4b264088cc75af5d112cd39a3af620d41c8240b9ab0dc1486",
+      "unique_audio": 6467
+    },
+    "librivox": {
+      "audio_sequence_sha256": "85867193895c8696f2f6bf224cbf20a988861e48573e4de3a2eb3ffd913a2383",
+      "dropped": {},
+      "effective_hours": 8.60822496220711,
+      "effective_rows": 7061,
+      "hours": 8.60822496220711,
+      "rows": 7061,
+      "source_manifest_sha256": "48427e63381e56d5bb8b48444024c0a1bd51d8c61e4083f4423d8b8779039925",
+      "unique_audio": 7061
+    },
+    "lumajang": {
+      "audio_sequence_sha256": "623285e318a521d9658d05b13a658324eea5ff7b16959143c70fd7b717ebf300",
+      "dropped": {},
+      "effective_hours": 11.498249999999983,
+      "effective_rows": 8450,
+      "hours": 11.498249999999983,
+      "rows": 8450,
+      "source_manifest_sha256": "e0cc57ab528a23d76ad9d098e16648a17ed02e88e31c1cbb4c65747afc78042f",
+      "unique_audio": 8450
+    },
+    "podfull": {
+      "audio_sequence_sha256": "3611a36ef2f55332b3abadcf34d513be592720f9df5a5fcbc429c0126c184225",
+      "dropped": {},
+      "effective_hours": 18.332095555554897,
+      "effective_rows": 10295,
+      "hours": 18.332095555554897,
+      "rows": 10295,
+      "source_manifest_sha256": "323385490b9cad368ae60b5278b871006b6228e3a6bcd05a7218404e7cb5524f",
+      "unique_audio": 10295
+    },
+    "semarang": {
+      "audio_sequence_sha256": "8a986e219f68c99ff1d85fc66a8a0da5a18c5e1e4aac2e39711a524d58b26e85",
+      "dropped": {},
+      "effective_hours": 5.872000000000006,
+      "effective_rows": 3481,
+      "hours": 5.872000000000006,
+      "rows": 3481,
+      "source_manifest_sha256": "1d4dbf7641fcf65e3c40a53548f575e1541063700438382fab403bfb4f823815",
+      "unique_audio": 3481
+    },
+    "slr41": {
+      "audio_sequence_sha256": "87f0da1973fcdf6099591b150ec661d67e80fc778028385e34cdd4934e74eb80",
+      "dropped": {},
+      "effective_hours": 6.990820266203693,
+      "effective_rows": 5822,
+      "hours": 6.990820266203693,
+      "rows": 5822,
+      "source_manifest_sha256": "b81c3dbba219d97fa32154e00b8becab3757752acd9849ff9c6b963a8ba2ffab",
+      "unique_audio": 5822
+    },
+    "suroboyoan": {
+      "audio_sequence_sha256": "6ad51963262e4b0ecd5905c17d2d798f6090d300493369e1df56258bbc0a2c9d",
+      "dropped": {},
+      "effective_hours": 0.7236088888888887,
+      "effective_rows": 300,
+      "hours": 0.7236088888888887,
+      "rows": 300,
+      "source_manifest_sha256": "37e12214017025e7e95bb3800ab9998968f09000e5a17456efcb61c5d24bbb8c",
+      "unique_audio": 300
+    },
+    "tier80c": {
+      "audio_sequence_sha256": "5227881551499e2cd126e84a9d76a4c8813b52a6f5d9894b25611e2bcfd048b1",
+      "dropped": {
+        "over30seconds": 4
+      },
+      "effective_hours": 6.568562065972297,
+      "effective_rows": 977,
+      "hours": 6.602087065972298,
+      "rows": 981,
+      "source_manifest_sha256": "728771a940e7a074c38aa146fe6588f98f5958ab60b79db1f112d7373357d9ce",
+      "unique_audio": 981
+    },
+    "tts": {
+      "audio_sequence_sha256": "d1d2593e7d496e25140d836cdd3e27575ebb16d35b1eadb6fc6afd41a1f6504a",
+      "dropped": {},
+      "effective_hours": 7.805500000000008,
+      "effective_rows": 4200,
+      "hours": 7.805500000000008,
+      "rows": 4200,
+      "source_manifest_sha256": "d51e1aba1fbf6ae0c2d083be70634f66f121c10bc81c1316ea8495f065d19645",
+      "unique_audio": 4200
+    }
+  },
+  "stage1": {
+    "C1": {
+      "effective_hours": 164.65379524266194,
+      "effective_rows": 98266,
+      "manifests": [
+        {
+          "effective_hours": 10.156890017361258,
+          "effective_rows": 6467,
+          "hours": 10.156890017361258,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/jember.tsv",
+          "rows": 6467,
+          "sha256": "11b3a5373e612fb49caa17f4c9eff53a3526459e784ccbe4507fe815a8bdf65c",
+          "source": "jember"
+        },
+        {
+          "effective_hours": 10.156890017361258,
+          "effective_rows": 6467,
+          "hours": 10.156890017361258,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/jember.tsv",
+          "rows": 6467,
+          "sha256": "11b3a5373e612fb49caa17f4c9eff53a3526459e784ccbe4507fe815a8bdf65c",
+          "source": "jember"
+        },
+        {
+          "effective_hours": 10.156890017361258,
+          "effective_rows": 6467,
+          "hours": 10.156890017361258,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/jember.tsv",
+          "rows": 6467,
+          "sha256": "11b3a5373e612fb49caa17f4c9eff53a3526459e784ccbe4507fe815a8bdf65c",
+          "source": "jember"
+        },
+        {
+          "effective_hours": 10.164533333333335,
+          "effective_rows": 2783,
+          "hours": 10.204450000000001,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/fleurs_jv.tsv",
+          "rows": 2787,
+          "sha256": "912ce2d723b50773e74cc46a02442fe4ee60cccfa937a31d3b465d98a82c46a2",
+          "source": "fleurs_jv"
+        },
+        {
+          "effective_hours": 9.016849999999998,
+          "effective_rows": 2571,
+          "hours": 9.093566666666666,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/fleurs_id.tsv",
+          "rows": 2579,
+          "sha256": "0f50c191a967e7fea285a4d32a15df5a9acdcf33b606a6f836322dda3b61e1a0",
+          "source": "fleurs_id"
+        },
+        {
+          "effective_hours": 8.60822496220711,
+          "effective_rows": 7061,
+          "hours": 8.60822496220711,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/librivox.tsv",
+          "rows": 7061,
+          "sha256": "312ba2630c797e0831cee61768b32de854269dce3c14af7f1435e3e24556d759",
+          "source": "librivox"
+        },
+        {
+          "effective_hours": 11.498249999999983,
+          "effective_rows": 8450,
+          "hours": 11.498249999999983,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/lumajang.tsv",
+          "rows": 8450,
+          "sha256": "5701e0f41d4fa1c72b50fdde797dc57f1ef12a344b0cfb9cb4ab114f44479624",
+          "source": "lumajang"
+        },
+        {
+          "effective_hours": 2.243108333333334,
+          "effective_rows": 335,
+          "hours": 2.561710370370371,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/dev.tsv",
+          "rows": 372,
+          "sha256": "0f8588087d90f7ffa1153eaea9a391ae29258e1bc4ff96a3cc48678fdef4b306",
+          "source": "dev"
+        },
+        {
+          "effective_hours": 2.243108333333334,
+          "effective_rows": 335,
+          "hours": 2.561710370370371,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/dev.tsv",
+          "rows": 372,
+          "sha256": "0f8588087d90f7ffa1153eaea9a391ae29258e1bc4ff96a3cc48678fdef4b306",
+          "source": "dev"
+        },
+        {
+          "effective_hours": 2.243108333333334,
+          "effective_rows": 335,
+          "hours": 2.561710370370371,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/dev.tsv",
+          "rows": 372,
+          "sha256": "0f8588087d90f7ffa1153eaea9a391ae29258e1bc4ff96a3cc48678fdef4b306",
+          "source": "dev"
+        },
+        {
+          "effective_hours": 5.872000000000006,
+          "effective_rows": 3481,
+          "hours": 5.872000000000006,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/semarang.tsv",
+          "rows": 3481,
+          "sha256": "5ceaa428a1c8865747b0952bd17e84f01319858fd06a338fb5ee81c71cd5c251",
+          "source": "semarang"
+        },
+        {
+          "effective_hours": 6.990820266203693,
+          "effective_rows": 5822,
+          "hours": 6.990820266203693,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/slr41.tsv",
+          "rows": 5822,
+          "sha256": "eea1788b4dc6afbc855419af181a1d922301f2d0e8e8679131a2c5bb37ef524e",
+          "source": "slr41"
+        },
+        {
+          "effective_hours": 27.725635786820714,
+          "effective_rows": 23276,
+          "hours": 27.725635786820714,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/cv_id.tsv",
+          "rows": 23276,
+          "sha256": "9ac190e6d6b79b0cf1dc5166dcaa143d2ba701cc75bbb667fa29510d70e91719",
+          "source": "cv_id"
+        },
+        {
+          "effective_hours": 0.9924554166666664,
+          "effective_rows": 185,
+          "hours": 1.327000416666667,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/cvjv.tsv",
+          "rows": 221,
+          "sha256": "57ccce085928fb8eb7dd46486891994fe60681165e8c437d945ee21b1b64bb65",
+          "source": "cvjv"
+        },
+        {
+          "effective_hours": 0.7236088888888887,
+          "effective_rows": 300,
+          "hours": 0.7236088888888887,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/suroboyoan.tsv",
+          "rows": 300,
+          "sha256": "37e12214017025e7e95bb3800ab9998968f09000e5a17456efcb61c5d24bbb8c",
+          "source": "suroboyoan"
+        },
+        {
+          "effective_hours": 6.568562065972297,
+          "effective_rows": 977,
+          "hours": 6.602087065972298,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/tier80c.tsv",
+          "rows": 981,
+          "sha256": "4d39ea94ac6fa8e444bcacdd648c12ba10424bfada9e5a9d7ddf9bd4e516ca01",
+          "source": "tier80c"
+        },
+        {
+          "effective_hours": 18.332095555554897,
+          "effective_rows": 10295,
+          "hours": 18.332095555554897,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/podfull.tsv",
+          "rows": 10295,
+          "sha256": "b685416fd0a312ecbec5632c7324de8e736562d225f45de3bae048a542e9fd1c",
+          "source": "podfull"
+        },
+        {
+          "effective_hours": 3.4620137413194483,
+          "effective_rows": 620,
+          "hours": 3.4620137413194483,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/betawi.tsv",
+          "rows": 620,
+          "sha256": "31903c20498a335c5ccd43bdf516d6e4347e54cd743a18287176be1da27e4222",
+          "source": "betawi"
+        },
+        {
+          "effective_hours": 8.72103072916669,
+          "effective_rows": 7626,
+          "hours": 8.72103072916669,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/indo27.tsv",
+          "rows": 7626,
+          "sha256": "e76ce843e03b712b024fdaf258ccb1d6ee0d00541115f4e2688497f637201c30",
+          "source": "indo27"
+        },
+        {
+          "effective_hours": 7.805500000000008,
+          "effective_rows": 4200,
+          "hours": 7.805500000000008,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/tts.tsv",
+          "rows": 4200,
+          "sha256": "c92f35aa16d18840cd7128ab89dd5260e7a72406ec644b073bfd5f74d1e340a5",
+          "source": "tts"
+        },
+        {
+          "effective_hours": 0.9722194444444444,
+          "effective_rows": 213,
+          "hours": 0.9722194444444444,
+          "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/errington.tsv",
+          "rows": 213,
+          "sha256": "bcd40991f52c906a3bcff301fde714c52174b1f7951219c78724ff15f118f688",
+          "source": "errington"
+        }
+      ],
+      "nominal_hours": 166.09430468710642,
+      "nominal_rows": 98429
+    }
+  },
+  "stage2": {
+    "effective_hours": 125.36093577217646,
+    "effective_rows": 75312,
+    "manifests": [
+      {
+        "effective_hours": 10.156890017361258,
+        "effective_rows": 6467,
+        "hours": 10.156890017361258,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/jember.tsv",
+        "rows": 6467,
+        "sha256": "11b3a5373e612fb49caa17f4c9eff53a3526459e784ccbe4507fe815a8bdf65c",
+        "source": "jember"
+      },
+      {
+        "effective_hours": 10.156890017361258,
+        "effective_rows": 6467,
+        "hours": 10.156890017361258,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/jember.tsv",
+        "rows": 6467,
+        "sha256": "11b3a5373e612fb49caa17f4c9eff53a3526459e784ccbe4507fe815a8bdf65c",
+        "source": "jember"
+      },
+      {
+        "effective_hours": 10.156890017361258,
+        "effective_rows": 6467,
+        "hours": 10.156890017361258,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/jember.tsv",
+        "rows": 6467,
+        "sha256": "11b3a5373e612fb49caa17f4c9eff53a3526459e784ccbe4507fe815a8bdf65c",
+        "source": "jember"
+      },
+      {
+        "effective_hours": 10.164533333333335,
+        "effective_rows": 2783,
+        "hours": 10.204450000000001,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/fleurs_jv.tsv",
+        "rows": 2787,
+        "sha256": "912ce2d723b50773e74cc46a02442fe4ee60cccfa937a31d3b465d98a82c46a2",
+        "source": "fleurs_jv"
+      },
+      {
+        "effective_hours": 9.016849999999998,
+        "effective_rows": 2571,
+        "hours": 9.093566666666666,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/fleurs_id.tsv",
+        "rows": 2579,
+        "sha256": "0f50c191a967e7fea285a4d32a15df5a9acdcf33b606a6f836322dda3b61e1a0",
+        "source": "fleurs_id"
+      },
+      {
+        "effective_hours": 8.60822496220711,
+        "effective_rows": 7061,
+        "hours": 8.60822496220711,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/librivox.tsv",
+        "rows": 7061,
+        "sha256": "312ba2630c797e0831cee61768b32de854269dce3c14af7f1435e3e24556d759",
+        "source": "librivox"
+      },
+      {
+        "effective_hours": 11.498249999999983,
+        "effective_rows": 8450,
+        "hours": 11.498249999999983,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/lumajang.tsv",
+        "rows": 8450,
+        "sha256": "5701e0f41d4fa1c72b50fdde797dc57f1ef12a344b0cfb9cb4ab114f44479624",
+        "source": "lumajang"
+      },
+      {
+        "effective_hours": 2.243108333333334,
+        "effective_rows": 335,
+        "hours": 2.561710370370371,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/dev.tsv",
+        "rows": 372,
+        "sha256": "0f8588087d90f7ffa1153eaea9a391ae29258e1bc4ff96a3cc48678fdef4b306",
+        "source": "dev"
+      },
+      {
+        "effective_hours": 2.243108333333334,
+        "effective_rows": 335,
+        "hours": 2.561710370370371,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/dev.tsv",
+        "rows": 372,
+        "sha256": "0f8588087d90f7ffa1153eaea9a391ae29258e1bc4ff96a3cc48678fdef4b306",
+        "source": "dev"
+      },
+      {
+        "effective_hours": 2.243108333333334,
+        "effective_rows": 335,
+        "hours": 2.561710370370371,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/dev.tsv",
+        "rows": 372,
+        "sha256": "0f8588087d90f7ffa1153eaea9a391ae29258e1bc4ff96a3cc48678fdef4b306",
+        "source": "dev"
+      },
+      {
+        "effective_hours": 5.872000000000006,
+        "effective_rows": 3481,
+        "hours": 5.872000000000006,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/semarang.tsv",
+        "rows": 3481,
+        "sha256": "5ceaa428a1c8865747b0952bd17e84f01319858fd06a338fb5ee81c71cd5c251",
+        "source": "semarang"
+      },
+      {
+        "effective_hours": 6.990820266203693,
+        "effective_rows": 5822,
+        "hours": 6.990820266203693,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/slr41.tsv",
+        "rows": 5822,
+        "sha256": "eea1788b4dc6afbc855419af181a1d922301f2d0e8e8679131a2c5bb37ef524e",
+        "source": "slr41"
+      },
+      {
+        "effective_hours": 27.725635786820714,
+        "effective_rows": 23276,
+        "hours": 27.725635786820714,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/cv_id.tsv",
+        "rows": 23276,
+        "sha256": "9ac190e6d6b79b0cf1dc5166dcaa143d2ba701cc75bbb667fa29510d70e91719",
+        "source": "cv_id"
+      },
+      {
+        "effective_hours": 0.9924554166666664,
+        "effective_rows": 185,
+        "hours": 1.327000416666667,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/cvjv.tsv",
+        "rows": 221,
+        "sha256": "57ccce085928fb8eb7dd46486891994fe60681165e8c437d945ee21b1b64bb65",
+        "source": "cvjv"
+      },
+      {
+        "effective_hours": 0.7236088888888887,
+        "effective_rows": 300,
+        "hours": 0.7236088888888887,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/suroboyoan.tsv",
+        "rows": 300,
+        "sha256": "37e12214017025e7e95bb3800ab9998968f09000e5a17456efcb61c5d24bbb8c",
+        "source": "suroboyoan"
+      },
+      {
+        "effective_hours": 6.568562065972297,
+        "effective_rows": 977,
+        "hours": 6.602087065972298,
+        "path": "/home/exouser/mozilla-data-collective-competition/work/stage1_curriculum/private/manifests/tier80c.tsv",
+        "rows": 981,
+        "sha256": "4d39ea94ac6fa8e444bcacdd648c12ba10424bfada9e5a9d7ddf9bd4e516ca01",
+        "source": "tier80c"
+      }
+    ],
+    "nominal_hours": 126.80144521662092,
+    "nominal_rows": 75475
+  },
+  "status": "C1_ready_C2_pending",
+  "trainer_sha256": "8ef0f20e430330569875bac587d45207b3e9b98d28b23c478ffccf48b313c30e",
+  "unique_audio_count": 83351,
+  "unique_encode_audio_count": 76512,
+  "unique_encode_hours": 125.81090352391189,
+  "unique_original_bytes": 15911421835,
+  "voice_note_unique_exclusions": 6839
+}

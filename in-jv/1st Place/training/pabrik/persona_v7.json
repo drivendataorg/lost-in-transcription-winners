@@ -1,0 +1,20 @@
+{
+  "_catatan": "15 persona VoxCPM2 (instruct dalam kurung di awal teks). Dibuat 7 Sep 2026 08:00 atas perintah user. Diuji smoke 2 klip/persona → sidang telinga user → hanya yang 'ngobrol' dipakai produksi. Terbukti alami (S2, 6 Sep): ibu-ibu ramah (lama p1) dan cewek muda semangat (lama p3). Dibuang: mas-mas warung (p4), mbak-mbak curhat (p5) — 'seperti orang baca'.",
+  "persona": [
+    {"id": "q01", "asal": "lama p1 (terbukti)", "teks": "(ibu-ibu ramah cerita santai, logat Jawa)"},
+    {"id": "q02", "asal": "lama p3 (terbukti)", "teks": "(cewek muda semangat cerita ke temen, logat Jawa)"},
+    {"id": "q03", "asal": "baru", "teks": "(perempuan paruh baya, suara hangat, ngobrol pelan sambil sesekali tertawa kecil, logat Jawa Tengah)"},
+    {"id": "q04", "asal": "baru", "teks": "(laki-laki muda kalem, suara agak berat, bercerita santai seperti kirim pesan suara ke teman, logat Jawa)"},
+    {"id": "q05", "asal": "baru", "teks": "(remaja perempuan ceria, bicara agak cepat, kadang tertawa, gaya ngobrol sehari-hari, logat Jawa)"},
+    {"id": "q06", "asal": "baru", "teks": "(bapak-bapak usia lima puluhan, suara serak ramah, bercerita santai dan sabar, logat Jawa Tengah medhok)"},
+    {"id": "q07", "asal": "baru", "teks": "(perempuan muda lelah sehabis kerja, curhat pelan ke sahabat lewat pesan suara, logat Jawa tipis)"},
+    {"id": "q08", "asal": "baru", "teks": "(laki-laki tiga puluhan, suara ringan dan humoris, ngobrol santai seperti bercanda dengan teman kantor, logat Jawa)"},
+    {"id": "q09", "asal": "baru", "teks": "(ibu muda sambil momong anak, suara lembut agak tergesa, bercerita apa adanya, logat Jawa Tengah)"},
+    {"id": "q10", "asal": "baru", "teks": "(mahasiswa laki-laki, bicara cepat dan antusias menceritakan pengalaman, logat Jawa)"},
+    {"id": "q11", "asal": "baru", "teks": "(nenek-nenek ramah, bicara pelan dan jelas, bercerita ke cucunya, logat Jawa Tengah kental)"},
+    {"id": "q12", "asal": "baru", "teks": "(perempuan tiga puluhan, suara tenang dan rapi, bercerita runtut seperti menjelaskan ke teman, logat Jawa tipis)"},
+    {"id": "q13", "asal": "baru", "teks": "(laki-laki muda ngantuk-ngantuk, suara pelan agak malas, ngobrol santai malam hari, logat Jawa)"},
+    {"id": "q14", "asal": "baru", "teks": "(perempuan penjual di pasar, suara lantang ramah, bercerita semangat sambil sibuk, logat Jawa Tengah medhok)"},
+    {"id": "q15", "asal": "baru", "teks": "(kakek-kakek tenang, suara dalam, bercerita pelan dengan jeda berpikir, logat Jawa Tengah)"}
+  ]
+}

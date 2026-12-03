@@ -1,0 +1,10 @@
+# Versi terkunci di skrip job Nahuatl (jobs/ft_omni/k_ft_omni.sh, jobs/ft_omni/k_ctc7b.sh). Tidak ada pip freeze yang tersimpan untuk run Nahuatl.
+# Pinned versions from the Nahuatl job scripts. No pip freeze was saved for the Nahuatl runs.
+torch==2.8.0          # --index-url https://download.pytorch.org/whl/cu128
+torchaudio==2.8.0     # --index-url https://download.pytorch.org/whl/cu128
+transformers==4.57.6
+pyctcdecode==0.5.0    # CTC + LM stage
+kenlm==0.3.0          # CTC + LM stage
+pandas==2.3.3         # CTC stage: pandas 3 and pyarrow 22+ need NumPy 2, pyctcdecode 0.5.0 installs NumPy 1.26
+pyarrow==21.0.0       # CTC stage, same reason
+# Unpinned at run time: safetensors sentencepiece soundfile numpy librosa fastprogress jiwer typer, and pyarrow pandas outside the CTC venv

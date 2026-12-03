@@ -1,0 +1,65 @@
+{
+ "state_checked_utc": "2026-11-13 19:45 UTC",
+ "packages": {
+  "fleurs_jv_id": {
+   "name": "FLEURS Javanese + Indonesian read speech (training subset used by UHM, Lost In Transcription IN-JV)",
+   "locale": "jv-ID",
+   "rows": 5366,
+   "hours": 19.3,
+   "tar_bytes": 1153023467,
+   "tar_sha256": "554c0ceea38e746623a2d5b9c7d9239e90ebb45fb21d631e2e472cfd06a5fb62",
+   "licence": "CC-BY-4.0",
+   "mdc_submission_id": "cmw9ljjc1006p07mjxyv0actb",
+   "mdc_status": "approved",
+   "mdc_public_page": "https://mozilladatacollective.com/datasets/cmw9u45nj00ca07mj117ksdfx"
+  },
+  "librivox_indonesia": {
+   "name": "LibriVox-Indonesia read audiobooks, seven languages of Indonesia (training subset used by UHM, Lost In Transcription IN-JV)",
+   "locale": "id-ID",
+   "rows": 7061,
+   "hours": 8.68,
+   "tar_bytes": 291319139,
+   "tar_sha256": "0ce3954f4ae098660c01aba65de3fc4290a273ee84376293b828954319a450b2",
+   "licence": "CC0-1.0",
+   "mdc_submission_id": "cmw9li4nh006k07mj0h2x6w9b",
+   "mdc_status": "approved",
+   "mdc_public_page": "https://mozilladatacollective.com/datasets/cmwcnachv003007o1frm0lclz"
+  },
+  "openslr41_javanese": {
+   "name": "OpenSLR 41 — Large Javanese TTS speech corpus (training subset used by UHM, Lost In Transcription IN-JV)",
+   "locale": "jv-ID",
+   "rows": 5822,
+   "hours": 6.99,
+   "tar_bytes": 903669988,
+   "tar_sha256": "65c8669e763e160bd0312b5691514f288e2311cf1f932f54926c998c0fad9927",
+   "licence": "CC-BY-SA-4.0",
+   "mdc_submission_id": "cmw9lithp006o07mjemf4ijcy",
+   "mdc_status": "approved",
+   "mdc_public_page": "https://mozilladatacollective.com/datasets/cmwcnal1l003e07mhthshq1if"
+  },
+  "suroboyoan_jaal047": {
+   "name": "Suroboyoan (Surabaya Javanese) prompted speech — Jaal047 (training subset used by UHM, Lost In Transcription IN-JV)",
+   "locale": "jv-ID",
+   "rows": 300,
+   "hours": 0.72,
+   "tar_bytes": 33885785,
+   "tar_sha256": "a3fdd66cc5d89ab72a2f565eb87b152c3226e69fcf4c96dada66939610586dcd",
+   "licence": "CC-BY-SA-4.0",
+   "mdc_submission_id": "cmw9lhzwm006n07mqmic6y8k7",
+   "mdc_status": "approved",
+   "mdc_public_page": "https://mozilladatacollective.com/datasets/cmwc5skdt002f07npcxd81y63"
+  },
+  "youtube_ccby_harvest_tier80c": {
+   "name": "CC-BY YouTube Javanese/Indonesian speech segments with pseudo-labels, agreement-filtered (tier80c; used by UHM, Lost In Transcription IN-JV)",
+   "locale": "jv-ID",
+   "rows": 981,
+   "hours": 6.6,
+   "tar_bytes": 523812342,
+   "tar_sha256": "f2574e4363c1269ab2cc5ec6bf7454c0d778d54efb4f354a1f3f5ee8a3127777",
+   "licence": "CC-BY-3.0",
+   "mdc_submission_id": "cmw9lif6w006m07mj05sejj4u",
+   "mdc_status": "approved",
+   "mdc_public_page": "https://mozilladatacollective.com/datasets/cmwb89oct004907o4vw03i654"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+  "submission_id": 3378,
+  "revision": 5,
+  "original_payload_hashes_unchanged": true,
+  "original_inference_source_files": 9,
+  "original_model_files": 41,
+  "original_outer_payloads": 28,
+  "original_bundle_sha256": "c0bf854ac1a2ac16e6f141e50fe09224b99552704e0394cc5f02c0412b58cc69",
+  "original_checkpoint_record_sha256": "a9c587358a57b8f1b49429619b6177cacce58baaa15794aaf329f4708872d682",
+  "submission_archive_sha256": "7c602d0cd5b98c0b5c764852bf2c269380a9a0c1b8a63194914c9d4a5346585f",
+  "cpu_integrity_tests_passed": 9,
+  "verify_only": {
+    "source_profile": "original-3378",
+    "model_validation": {
+      "mode": "original_full_sha256",
+      "files": 41
+    },
+    "gpu_inference_executed": false
+  },
+  "training_smoke": {
+    "whisper": {
+      "steps": 2,
+      "all_adapter_tensors_finite": true,
+      "floating_tensors_checked": 1024,
+      "adapter_updated_between_steps": true,
+      "ct2_export_present": true,
+      "script": "src/training/historical/v2b_run.sh",
+      "gpu": "RTX 4090"
+    },
+    "omni": {
+      "steps": 4,
+      "encoder_tensor_changed": true,
+      "changed_values_in_checked_tensor": 1593847,
+      "optimizer_updates_min": 2,
+      "optimizer_updates_max": 3,
+      "amp_skipped_updates": 1,
+      "optimizer_updates": 3,
+      "all_export_tensors_finite": true,
+      "floating_tensors_checked": 808,
+      "fp16_export_present": true,
+      "script": "scripts/train_omni.sh",
+      "gpu": "RTX 4090"
+    },
+    "data_scope": "execution-only panel: 4 real Miami and 4 real dev clips; 2 Omni validation clips",
+    "full_training_performed": false
+  },
+  "original_leaderboard_wer": {
+    "public": 0.1021,
+    "private": 0.1016
+  },
+  "reference_dev155": {
+    "errors": 353,
+    "reference_words": 4994,
+    "wer": 0.07068482178614337,
+    "role": "seen in final weight training",
+    "csv_sha256": "f43c878d14193413bdbe09fe91c56933db20ad70926c3602bfc8615febb09af8"
+  },
+  "full_inference_rerun": false,
+  "inference_functionality_changed": false
+}

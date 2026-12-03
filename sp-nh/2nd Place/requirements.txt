@@ -1,0 +1,30 @@
+# Inference outside Docker (scripts/run_inference.py). Python 3.12, Linux x86_64, NVIDIA GPU.
+# These are the pins of the competition runtime (runtime/uv.lock) for every package the
+# submission imports, plus the CUDA 12 libraries CTranslate2 needs. The official runtime
+# image (README, option A) is the reference environment.
+#
+# Install in two steps because kenlm builds from source against the installed numpy:
+#   sudo apt-get install -y build-essential cmake libboost-all-dev libeigen3-dev zlib1g-dev ffmpeg libsndfile1
+#   pip install "numpy==2.3.5" "cython>=3.0.0" setuptools wheel
+#   pip install --no-build-isolation kenlm==0.3.0
+#   pip install -r requirements.txt
+#   export LD_LIBRARY_PATH="$(python -c 'import nvidia.cublas, nvidia.cudnn, os; print(os.path.dirname(nvidia.cublas.__file__)+"/lib:"+os.path.dirname(nvidia.cudnn.__file__)+"/lib")'):$LD_LIBRARY_PATH"
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.11.0+cu130
+transformers==4.57.6
+safetensors==0.8.0
+faster-whisper==1.2.1
+ctranslate2==4.8.2
+kenlm==0.3.0
+pyctcdecode==0.5.0
+numpy==2.3.5
+scipy==1.18.0
+librosa==1.0.0
+soundfile==0.14.0
+pandas==3.0.5
+# CTranslate2 4.8.2 loads cuBLAS 12 / cuDNN 9 at runtime (needed for the Whisper voters on GPU)
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+# helper scripts: weight download (scripts/download_weights.py) and scoring (scripts/score.py)
+huggingface_hub==0.36.2
+jiwer==4.0.0

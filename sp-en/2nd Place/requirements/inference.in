@@ -1,0 +1,12 @@
+-c runtime-reference-constraints.txt
+torch @ https://download-r2.pytorch.org/whl/cu130/torch-2.11.0%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=96911323dcfcd42028c7e8edde7bdf25bb187753234e8775f0f3f112e86a22db
+faster-whisper==1.2.1
+ctranslate2==4.8.2
+transformers==4.57.6
+qwen-asr==0.0.6
+onnx-asr==0.12.0
+onnxruntime==1.29.0
+av==18.1.0
+soundfile==0.14.0
+nvidia-cublas-cu12
+nvidia-cudnn-cu12

@@ -1,0 +1,1 @@
+{"samp_n": 0, "samp_temp": 0.7, "samp_eps": 0.01, "samp_seed": 14, "beam": 1, "lid_thr": 1.01, "batch": 8, "frame_budget": 12000, "rover_pivot": 0}

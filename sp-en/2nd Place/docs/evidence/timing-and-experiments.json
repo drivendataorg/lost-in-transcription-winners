@@ -1,0 +1,61 @@
+{
+  "recent_recipe_training": {
+    "v2b": {
+      "seconds": 2871,
+      "step": 300,
+      "gpu": "RTX 4090",
+      "scope": "training loop to final step",
+      "minutes_rounded": 47.9
+    },
+    "turbo": {
+      "seconds": 1790,
+      "step": 300,
+      "gpu": "RTX 4090",
+      "scope": "training loop to final step",
+      "minutes_rounded": 29.8
+    },
+    "omni": {
+      "seconds": 2400.6,
+      "step": 1600,
+      "gpu": "RTX 4090",
+      "scope": "trainer elapsed time including in-training evaluation",
+      "minutes_rounded": 40.0
+    }
+  },
+  "original_omni": {
+    "gpu": "T4",
+    "steps": 1600,
+    "reported": "original Omni run: ~3.3 h on a T4"
+  },
+  "original_inference": {
+    "gpu": "A100 80 GB",
+    "clips": 592,
+    "whisper_s": [
+      399,
+      316,
+      312
+    ],
+    "turbo_s": 135,
+    "omni_s": 32,
+    "qwen_s": 493,
+    "parakeet_cpu_parallel_s": 409.6,
+    "total_s": 1712,
+    "source_sha256": "35cfb81048d2072b509d697122a9a3aa2b0b4088b812fb2cd90d3694aba4f885"
+  },
+  "projected_speedups": {
+    "dev10_only": 5.487179487179487,
+    "without_qwen": 1.4044298605414274,
+    "scope": "arithmetic projections from recorded stages, not measured variants"
+  },
+  "excluded_experiments": {
+    "Whisper full fine-tuning": "Worse on both held-out dev speakers; not adopted.",
+    "Contrastive training": "Hold-out cl 0.1772 vs CE 0.1770; selection gate failed.",
+    "Parakeet fine-tuning": "Valid completed runs; ensemble selection gate failed.",
+    "Qwen fine-tuning": "Valid completed runs; frozen-ensemble selection gate failed.",
+    "Other zero-shot models": "Granite dev WER 0.6197; Canary, VibeVoice and Cohere contribution gates failed.",
+    "LoRA averaging": "Effects within uncertainty or below adoption threshold.",
+    "SpeechCollage": "Completed pilot; hold-out improvement below threshold.",
+    "Code-switch-density sampling": "Completed A/B; not adopted."
+  },
+  "whisper_variants": "S1 and dev10 share the v2b recipe family; seed and dev-repeat differences are specified in the training recipes. No separate duration is reported."
+}

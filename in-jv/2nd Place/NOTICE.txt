@@ -1,0 +1,18 @@
+IN-JV_2026-09-30_E_submission.zip - Lost in Transcription, Indonesian-Javanese track, submission id-3228
+University of Hawaii at Manoa
+sha256 0bae1d240dbc7364e97a03f6c56aa91f400c5b44a2a53b8c8cf9efb487dc9fe7 (4,340,114,777 bytes)
+
+These notices accompany the submitted archive. What is inside it:
+
+model/      Our fine-tune of openai/whisper-large-v3 (revision 06f233fe06e710322aca913c1bc4249a0d71fce1), which is
+            released under the Apache License 2.0 (LICENSE-Apache-2.0.txt). What we changed: full fine-tuning in
+            stages (breadth, breadth insert, focus) on the datasets listed in
+            DISCLOSURE_external_data_and_models.md, three seeds averaged in FP32 and saved in FP16.
+            Licence of the fine-tuned weights: Mozilla Public License 2.0, as the competition rules require for
+            winning submissions. Several training datasets are CC-BY-NC-SA-4.0 (among them the competition's own
+            Jember corpus) and others CC-BY-SA-4.0; if you build on these weights, please review those sources'
+            terms. Attribution for the training data is in DISCLOSURE_external_data_and_models.md.
+model_ind/  The unmodified openai/whisper-large-v3-turbo weights (snapshot
+            41f01f3fe87f28c78e2fbf8b568835947dd65ed9), MIT licence (LICENSE-MIT.txt). Used only for clips tagged
+            "ind"; no test clip carries that tag.
+main.py, asr_engine.py   The inference code, Mozilla Public License 2.0 (notice in each file).

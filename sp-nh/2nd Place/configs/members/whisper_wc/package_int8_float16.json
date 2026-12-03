@@ -1,0 +1,19 @@
+{
+  "run_id": "20261001-175510_1aa717",
+  "checkpoint": "best",
+  "base_model": "openai/whisper-large-v2",
+  "quantization": "int8_float16",
+  "total_mb": 1556.1,
+  "files": [
+    "config.json",
+    "model.bin",
+    "preprocessor_config.json",
+    "tokenizer.json",
+    "vocabulary.json"
+  ],
+  "volume_path": "/ckpts/runs/20261001-175510_1aa717/submission_assets/faster_whisper",
+  "verify": {
+    "cuda": "FAILED: RuntimeError: Library libcublas.so.12 is not found or cannot be loaded",
+    "cpu": "OK (lang=es)"
+  }
+}

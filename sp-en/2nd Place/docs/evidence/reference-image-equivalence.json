@@ -1,0 +1,12 @@
+{
+  "parent_image_full_dev155_tested": "sha256:70c8b43438def0c466941b185615974b80b7bba9b40d5dfbafcd2283ec26ddbd",
+  "reference_image": "sha256:dcf34d403d153ddd71fd12585e119d95eb3b17676bd76fe2c3fcd69ca92d123e",
+  "reference_tag": "spen-reference:3087188-cudnn924",
+  "package_versions_identical_to_tested_parent": true,
+  "packages": 281,
+  "package_versions_sha256": "cca3058e3b2ac54c022df98b8142aa46581d574f384eff58cf1403ea5ab131c7",
+  "all_ten_cudnn_libraries_byte_identical_to_tested_parent": true,
+  "fresh_network_disabled_container_check": true,
+  "full_gpu_test_reused_from_identical_parent_payload": true,
+  "changes": "ordered reinstall of the same CUDA12 wheel and a standalone verifier; no new model/source bytes"
+}

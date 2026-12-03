@@ -1,0 +1,7 @@
+# LibriVox-Indonesia read audiobooks, seven languages of Indonesia (training subset used by UHM, Lost In Transcription IN-JV)
+
+**What it is.** LibriVox audiobook recordings with sentence-level text, as distributed by the `indonesian-nlp/librivox-indonesia` Hugging Face dataset (https://huggingface.co/datasets/indonesian-nlp/librivox-indonesia); readings of public-domain books by volunteer readers in Indonesian, Javanese, Balinese, Sundanese, Acehnese, Minangkabau and Buginese (train split).
+**Licence.** CC0 1.0 (dataset card; LibriVox recordings are public domain). This package is a re-publication of the subset we used.
+**Contents.** 7061 clips (8.68 h), the original MP3 files unchanged under `audio/<language>/<book>/`, with `manifest.tsv` (file, duration, transcript as distributed). Clips longer than 30 s were excluded from training by the trainer; they are included here unchanged. Targets passed through the competition's own text normaliser at training time; the text in manifest.tsv is as distributed by the source.
+**Context.** Lost In Transcription: Indonesian-Javanese Track (Mozilla Data Collective / DrivenData, Sept–Oct 2026); prize-finalist submission id-3284 (University of Hawaii at Manoa). Published at the close of the competition to satisfy the rule that external training data be made available on the Mozilla Data Collective.
+**Contact.** Samuel Watson, University of Hawaii at Manoa
